@@ -163,3 +163,80 @@ footer {
   font-size: 1.6rem;
 }
 
+/* Article components: reusable boxes for posts */
+$card-background: #f7f7f7;
+$card-border: #e6e6e6;
+$card-title-color: #444;
+$card-muted-color: #999;
+$offer-background: beige;
+
+/* Insight card: highlighted insight, pattern or lesson within an article */
+.insight-card {
+  background-color: $card-background;
+  border: 1px solid $card-border;
+  border-radius: 8px;
+  padding: 0.8em 1em;
+  margin-bottom: 15px;
+}
+
+.insight-card__title {
+  font-weight: bold;
+  color: $card-title-color;
+  margin-bottom: 0.3em;
+}
+
+.insight-card__body {
+  font-size: 0.95em;
+}
+
+.insight-card__number {
+  color: $card-muted-color;
+}
+
+.insight-card__link {
+  font-size: 0.8em;
+  margin-top: 0.4em;
+}
+
+/* Lessons grid: insight cards side by side (one column on narrow screens) */
+.lessons-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.lessons-grid > .insight-card {
+  flex: 1 1 300px;
+  margin-bottom: 0;
+}
+
+/* Offer box: services and products related to the article's topic */
+.offer-box {
+  border: 1px dotted black;
+  padding: 1em;
+  background-color: $offer-background;
+  overflow: auto;
+}
+
+.post-content .offer-box__title {
+  margin-top: 0;
+}
+
+.offer-box > :last-child {
+  margin-bottom: 0;
+}
+
+.offer-box__photo {
+  float: left;
+  width: 110px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid $card-border;
+  margin: 0 1em 0.5em 0;
+}
+
+.offer-box ul {
+  clear: both;
+}
