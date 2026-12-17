@@ -1,0 +1,43 @@
+---
+layout: project
+title: "Circle K eMobility: towards effective cross-functional value streams"
+since: Case study
+lead: "How Circle K eMobility evolved from a startup/lab in Norway, through many challenges and improvements, towards a scalable organization and operating model that is now scaling globally."
+description: "Circle K eMobility case study: from a startup/lab in Norway, and from silos, towards cross-functional value streams and a scalable operating model that is now scaling globally."
+permalink: /case-studies/ck-emobility-modernization
+wide: true
+nav: Consulting
+parent: { url: "/consulting/", label: "Consulting" }
+sections:
+  - { id: overview, label: "Overview" }
+  - { id: talks, label: "Talks, videos and slides" }
+---
+
+<section class="mod-section" id="overview">
+  <h2>Overview</h2>
+  <p class="mod-text">Circle K eMobility started as a startup/lab in Norway. Together with its leaders and teams, we went through many challenges and improvements, from silos towards cross-functional value streams, and towards a scalable organization and operating model that is now scaling globally.</p>
+  <ul class="mod-list">
+    <li>Evolving the org structures and operating model, from silos to cross-functional value streams</li>
+    <li>Closing capability gaps, such as modernizing legacy systems, with an enabling team (<a href="/amet">AMET</a>) working alongside the teams</li>
+    <li>Building the capabilities, enabling activities and platforms to keep improving, making modernization continuous</li>
+  </ul>
+  <figure class="mod-figure mod-figure--wide">
+    <img src="/assets/ffc2025-ck-emobility.png" alt="Circle K eMobility journey overview">
+  </figure>
+  <aside class="mod-callout">{% include icon-info.html %}<span>A detailed case study article is coming soon. Until then, the talks below tell the story with the Circle K eMobility leaders.</span></aside>
+</section>
+
+<section class="mod-section" id="talks">
+  <h2>Talks, videos and slides</h2>
+  <ul class="mod-rowlist">
+    {%- for t in site.data.talks %}
+    {%- if t.projects contains "ck" %}
+    {% include talk.html talk=t %}
+    {%- endif %}
+    {%- endfor %}
+  </ul>
+  <div class="mod-callout mod-callout--action">
+    <span>Facing similar challenges? This is the kind of work I do in consulting, and the core of the <b>Enabling Continuous Modernization</b> training.</span>
+    <span class="mod-callout__links"><a href="/consulting/">Consulting →</a><a href="/continuous-modernization">Enabling Continuous Modernization →</a></span>
+  </div>
+</section>
