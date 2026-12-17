@@ -9,7 +9,7 @@ nav: Consulting
 parent: { url: "/consulting/", label: "Consulting" }
 sections:
   - { id: overview, label: "Overview" }
-  - { id: talks, label: "Talks, videos and slides" }
+  - { id: talks, label: "Talk, video and slides" }
 ---
 
 <section class="mod-section" id="overview">
@@ -21,20 +21,18 @@ sections:
     <li>Building the capabilities, enabling activities and platforms to keep improving, making modernization continuous</li>
   </ul>
   <figure class="mod-figure mod-figure--wide">
-    <img src="/assets/ffc2025-ck-emobility.png" alt="Circle K eMobility journey overview">
+    <img src="/assets/ck-emobility-ffc2025.jpg" width="1600" height="894" alt="Circle K eMobility journey overview">
   </figure>
-  <aside class="mod-callout">{% include icon-info.html %}<span>A detailed case study article is coming soon. Until then, the talks below tell the story with the Circle K eMobility leaders.</span></aside>
+  <aside class="mod-callout mod-callout--wide">{% include icon-info.html %}<span>A detailed case study article is coming soon. Until then, the talk below tells the story with the Circle K eMobility leaders.</span></aside>
 </section>
 
 <section class="mod-section" id="talks">
-  <h2>Talks, videos and slides</h2>
+  <h2>Talk, video and slides</h2>
+  {%- assign ck_talk = site.data.talks | where: "id", "ama_2026" | first %}
   <ul class="mod-rowlist">
-    {%- for t in site.data.talks %}
-    {%- if t.projects contains "ck" %}
-    {% include talk.html talk=t %}
-    {%- endif %}
-    {%- endfor %}
+    {% include talk.html talk=ck_talk compact=true %}
   </ul>
+  <p class="mod-small">An earlier version of this talk: FastFlowConf 2025, with Jan Solhøy. <a href="/talks/#ffc_2025">Video and slides</a></p>
   <div class="mod-callout mod-callout--action">
     <span>Facing similar challenges? This is the kind of work I do in consulting, and the core of the <b>Enabling Continuous Modernization</b> training.</span>
     <span class="mod-callout__links"><a href="/consulting/">Consulting →</a><a href="/continuous-modernization">Enabling Continuous Modernization →</a></span>
