@@ -1,0 +1,28 @@
+// Articles (posts, minima "post" layout): same width, fonts and colours as the other pages.
+// The page uses the wide wrapper (see _config.yml defaults); the text column keeps a reading width.
+.post {
+	font-family: $mod-font;
+	color: $mod-ink;
+
+	.post-header { margin-bottom: 28px; }
+	.post-title { margin: 0; font-size: clamp(1.9rem, 5vw, 2.6rem); font-weight: 700; line-height: 1.15; letter-spacing: normal; color: $mod-ink; }
+	.post-meta { margin-top: 10px; font-size: 0.9rem; color: $mod-mute; }
+
+	.post-content {
+		max-width: $mod-reading;
+		font-size: 1.0625rem;
+		line-height: 1.65;
+		color: $mod-body;
+
+		h1, h2, h3, h4 { margin: 1.8em 0 0.6em; font-weight: 700; line-height: 1.25; letter-spacing: normal; color: $mod-ink; }
+		h1 { font-size: 1.6rem; }
+		h2 { font-size: 1.35rem; }
+		h3 { font-size: 1.15rem; }
+		h4 { font-size: 1rem; }
+		a { color: $mod-accent; }
+		strong, b { color: $mod-ink; }
+		img, iframe { max-width: 100%; }
+		img { height: auto; }
+		blockquote { padding-left: 16px; border-left: 4px solid $mod-border-soft; font-size: inherit; font-style: normal; letter-spacing: normal; color: $mod-mute; }
+	}
+}
