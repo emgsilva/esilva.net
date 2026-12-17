@@ -23,9 +23,9 @@ wide: true
       {%- if p.project == "active" %}
       <div class="mod-card">
         <div class="mod-card__tag">{{ p.since }}</div>
-        <h3>{{ p.title }}</h3>
+        <h3><a href="{{ p.url }}">{{ p.title }}</a></h3>
         <p>{{ p.lead }}</p>
-        <a class="mod-card__go" href="{{ p.url }}" aria-label="Open the {{ p.title }} project">Open the project</a>
+        <a class="mod-card__go" href="{{ p.url }}" tabindex="-1" aria-hidden="true">Open the project</a>
       </div>
       {%- endif %}
       {%- endfor %}
