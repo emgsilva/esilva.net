@@ -3,6 +3,7 @@ layout: post
 title:  "Podcast Interview: Team Topologies - a DSL for organization design and evolution"
 categories: [org design]
 post_id: "test"
+topics: [A, S, O]
 ---
 
 Another conversation on bol.com's TechLab podcast on the book [Team Topologies](https://esilva.net/articles/review-team_topologies).

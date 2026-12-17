@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Enabling Thinking & Teams Articles Series"
+topics: [E]
 ---
 
 > TL;DR: This is the first article of a series on Enabling Thinking & Teams. In it, I briefly frame this series and my motivations for writing it. Furthermore, I share my initial list of articles for the series (based on what I have been observing and learning on these topics). At the end of the article, I also have a link to a feedback form to gather insights on the topics I plan to cover and any other missing aspects.

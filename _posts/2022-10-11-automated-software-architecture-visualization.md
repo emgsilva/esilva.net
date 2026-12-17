@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Automated Software Architecture Visualization & Emergent Understanding"
+topics: [S]
 ---
 
 `TL;DR: Over the past decade, we have seen a “renaissance” of software systems architecture visualization in the form of automatically generated visualizations from artifacts of the deployed systems. These approaches provide teams with an increased awareness of the running software systems in and across teams’ scopes of work. These open doors for organizations to better understand, navigate and design how to evolve their products since they provide unprecedented awareness. Such developments also allow for what I call “emergent understanding”. We can see things we wouldn’t usually see in our previously manual approaches because we would take more narrowed views. I end the article reflecting on what I think are the upcoming vital developments on this topic, namely considering the perspective of the social systems that are driving these technical systems architecture.`

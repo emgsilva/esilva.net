@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Effective Enabling Teams - Video Course"
+topics: [E]
 ---
 
 I am so happy to announce the launching of my new video course on [“Effective Enabling Teams”](https://academy.teamtopologies.com/courses/effective-enabling-teams) for Team Topologies Academy, which I created with the brilliant Manuel Pais (co-author of the Team Topologies book). This course will help you understand the importance of Enabling Teams to address capability gaps and support a fast flow of changes and value to customers. You will learn how and when to kickstart, measure and scale Enabling Teams.

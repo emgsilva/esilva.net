@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Architecture Modernization Enabling Teams (AMET)"
+topics: [M, E]
 ---
 
 > _I co-authored this article with [Nick Tune](https://nick-tune.me/) ([article on Nick's blog](https://medium.com/nick-tune-tech-strategy-blog/architecture-modernization-enabling-teams-amet-23a7f867b284)) based on our individual experiences and experiences and learnings from working together with clients. It touches on several topics we are actively writing, developing, and [consulting](/consulting) on, in particular: [Architecture Modernization](https://www.empathysoft.co.uk), [Team Topologies - Enabling Teams](/enabling-teams), and [Architecture Topologies](/architecture-topologies) (AMET is an example of an architecture topologies' pattern that we are observing as very effective to help approaching architecture modernization initiatives and architecture practices in an organization). We are going to be exploring this and related topics in future writings._
@@ -9,7 +10,7 @@ title:  "Architecture Modernization Enabling Teams (AMET)"
 
 
 <br>
-<div align="center"><a href="/assets/amet.jg"><img src="/assets/amet.jpg" alt="AMET" width="80%"/></a></div>
+<div align="center"><a href="/assets/amet.jpg"><img src="/assets/amet.jpg" alt="AMET" width="80%"/></a></div>
 <br>
 
 This article describes a pattern we have observed and applied in multi-team-scope architecture modernization initiatives, the *Architecture Modernization Enabling Team* (AMET). An AMET is a type of architecture [enabling team](https://teamtopologies.com/key-concepts) that coordinates and upskills all teams and stakeholders in the modernization initiative.

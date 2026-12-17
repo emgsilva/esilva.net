@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Platform Engineering Hype"
+topics: [E]
 ---
 
 > this is a "quick summary" / "hot take" on some interesting ideas around "Platform Engineering" (inspired by a video from Dave Farley). I will be writing more about this topic in the future. In particular explore sound ideas, thinking models and practices to establish platforms that truly support "sustainable fast flow of change" (as opposed to the hype approach that is too much technology-driven and in my opinion rather dangerous and backwards step it taken without proper reasoning and positioning in organizations operating models).

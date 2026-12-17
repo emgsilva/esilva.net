@@ -1,6 +1,7 @@
 ---
 layout: post
-title:  "Fiver years of Team Topologies - Panel AmA 2025"
+title:  "Five years of Team Topologies - Panel AmA 2025"
+topics: [S]
 ---
 
 This year (2025), I had the pleasure of participating in a very interesting panel at the Agile meets Architecture conference on the topic of "5 years of Team Topologies", where we reflected on the impact, adoption, and developments around Team Topologies since its release five years ago. This was an excellent experience for me, as I was on the panel with people whom I genuinely admire and respect and with whom I have learned a great deal. Thank you to Michael Ploed for inviting me and assembling such a great panel.

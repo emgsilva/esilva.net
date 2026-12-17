@@ -2,6 +2,7 @@
 layout: post
 title: "Introduction to Sociotechnical Architecture: Why & What is it"
 permalink: /sociotechnical/sociotechnical-architecture_why-and-what.html
+topics: [S]
 ---
 
 `TL;DR: this article is the first of a series introducing Societechnical Architecture. In this series I cover why Sociotechnical Architecture is so relevant, what it is and how to start using it. On this first article I show why Sociotechnical Architecture approach (co-design organizational and technical systems) is fundamental to be able to maximize the impact of our products and the teams building & owning them. Furthermore, I will share a definition and typical interactions of the systems within Sociotechnical Architecture. On the following articles I will do a deep dive into several core traits of Sociotechnical Architecture and provide strategies to address them; I will also cover the typical phases of designing with a Sociotechnical approach in mind; finally I will share an overview on the state-of-the-art principles, methods and tools to comprehensively approach Sociotechnical Architecture. Along the way I will give concrete examples and stories to crystalize the different elements presented.`

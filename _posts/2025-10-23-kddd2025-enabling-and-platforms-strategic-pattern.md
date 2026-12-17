@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Enabling + Platforms Strategic Pattern - Talk Kandddinsky 2025"
+topics: [E]
 ---
 
 I had the pleasure of speaking again at the Kandddinsky conference— one of my favorite conferences. This year, I gave a new talk exploring a topic I have been working on for years, and in time, seeing that it seems to be a recurrent, yet often ignored, pattern: how can we effectively improve our organization and team skills by leveraging Enabling Activities and Platforms (as in @TeamTopologies)?

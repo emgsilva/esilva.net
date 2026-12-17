@@ -2,6 +2,7 @@
 layout: post
 title:  "Sociotechnical Architecture as Enabler of Product Thinking"
 categories: [product-thinking, sociotechnical-architecture]
+topics: [S]
 ---
 
 `TL;DR: This article provides an overview on several ideas I have been exploring on how Sociotechnical Architecture and Systems Thinking are key to enabling achieving the goals of Product thinking: "maximize the value exchange with the customer, continuously and at high-velocity". The core elements of the article were initially presented on my DDD EU 2021 talk [DDD_EU-Silva], but this article explores them further. In this article I do not go into “how to implement these ideas”, “who should do this”, etc. Those elements are explored in other articles and material (some still work-in-progress), which you will be able to find on my Sociotechnical Architecture & Systems page [Sociotech-Arch-Silva].`

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Platform Thinking Podcast - Emergent Platform and Evolution in Sociotechnical Systems "
+topics: [E, S]
 ---
 
 On the 20th of July, 2023, I had the pleasure of being on Jabe Bloom’s (and Ergonautic) [Platform Thinking podcast](https://www.youtube.com/@Ergonautic).

@@ -2,6 +2,7 @@
 layout: post
 title: "Introduction to Sociotechnical Architecture: Traits and Strategies"
 permalink: /sociotechnical/sociotechnical-architecture_traits-and-strategies.html
+topics: [S]
 ---
 
 `TL;DR: this is the second article of my "Introduction to Societechnical Architecture" series. In this series I cover why Sociotechnical Architecture is so relevant, what is it and how to start "doing it" when setting up your organization and strategies to build software products. In this article I will revisit all the different traits introduced in the first article (to set up a "Successful Restaurant") and elaborate on them in the context of building software products and the teams that own them. I will go over what is behind each trait, then share some strategies to address them. (Work-in-progress: I will be adding real-life examples on each of the traits, so we can further understand and consolidate each trait).`

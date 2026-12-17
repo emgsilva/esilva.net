@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Enabling Effective Remote Working - Principles and Patterns from Team Topologies (InfoQ article)"
+topics: [A, O, S]
 ---
 
 I have had the pleasure of writing an article for InfoQ with [Rich Allen](https://teamtopologies.com/all-ttvp/rich-allen-ttvp) on ["Enabling Effective Remote Working - Principles and Patterns from Team Topologies"](https://www.infoq.com/articles/remote-working-team-topologies/).

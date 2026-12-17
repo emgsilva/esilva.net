@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Review & Reflect: Team Topologies"
+topics: [S]
 ---
 
 `TL,DR: Review & Reflections on the book “Team Topologies”, by Matthew Skelton and Manuel Pais. A "must read" for anyone involved into organization and software architecture activities. As products grow in complexity these two systems (organization and technical systems) also become more complex. Traditionally we have Software Architects and Engineers with a huge focus on the Technical Architecture of the software products and mandate to work on it. However, organizational systems are seen as second class citizens and are architected organically, and many times by people without a clear understanding of their implication on the technical architecture (a.k.a. Conway's Law). In order to be successful and achieve "high velocity", organization and technical architecture must align and be co-designed. This book provides strong motivation for that co-design and introduces a clear and extremely actionable language to act on it. I highly recommend this book. To me, it is becoming a reference book to help on the design and evolution of organizations and their sociotechnical architecture! #SociotechnicalArchitecture #OrgDesign #OrgEvolution`

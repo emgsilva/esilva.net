@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Towards Sustainable Learning, Designing and Decision-making (Keynote Agile Tour Vienna 2023)"
+topics: [S, O]
 ---
 
 I was really happy to be invited to do the keynote opening for the [Agile Tour Vienna Conference edition 2023](https://agiletourvienna.at). This long-running event started as a local event but, over time, has become a great international conference on different topics around Agile and going beyond Agile. There were a lot of interesting talks and many engaged people. I had a great time and many interesting discussions over the whole day.

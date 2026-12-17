@@ -1,36 +1,38 @@
---- 
-layout: default 
+---
+layout: default
 title: Articles
+description: "Articles by Eduardo da Silva on Modern Org Dynamics, continuous modernization, enabling teams and platforms, org structures and leadership, and sociotechnical architecture."
 permalink: /articles/
+wide: true
 ---
 
-<div class="home">
-  <img src="/assets/articles.png" width="50px" align="left" hspace="10px">
-  {% if page.title %}
-  <h1>{{ page.title }}</h1>
-  {% endif %}
+<div class="mod" data-filter-scope>
 
-  <div>
-    {% if site.posts.size > 0 %}
-    <ul class="post-list">
-      {% for post in site.posts %}
-      <li>
-        {% assign date_format = site.minima.date_format | default: "%b %-d, %Y" %}
-        <span class="post-meta">{{ post.date | date: date_format }}</span>
-        <h3>
-          <a href="{{ post.url | relative_url }}">
-            {{ post.title | escape }}
-          </a>
-        </h3>
-        {% if site.show_excerpts %} {{ post.excerpt }} {% endif %}
-      </li>
-      {% endfor %}
-    </ul>
+  <section class="mod-section">
+    <h1>Articles</h1>
+    {% include newsletter-line.html what="new articles" %}
+  </section>
 
-    {% endif %}
+  <section class="mod-section mod-section--list">
+    {% include topic-filter.html label="Filter articles" all="All articles" %}
+    {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" %}
+    {%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+    {%- for year in years %}
+    <div data-filter-section>
+      <h2 class="mod-year">{{ year.name }}</h2>
+      <ul class="mod-rowlist">
+        {%- for post in year.items %}
+        <li class="mod-postrow" data-topics="{{ post.topics | join: ' ' }}">
+          <div>
+            <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+            {% include topic-tags.html topics=post.topics %}
+          </div>
+          <span>{{ post.date | date: date_format }}</span>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endfor %}
+  </section>
 
-  </div>
-
-  <a rel="me" style="color:white" href="https://mastodon.social/@eduardodasilva">.</a>
-  
 </div>

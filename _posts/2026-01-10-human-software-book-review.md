@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Book Review: Human software"
+topics: [A, O]
 ---
 
 > _“You can tell the mood of the systems from the people who are supporting it. That is what true legacy is, it’s the human history of the company.”_

@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  "Reflection and Insights on (some topics of) InfoQ Trends Report 2022"
+topics: [S]
 ---
 
 InfoQ has just published its “[InfoQ Trends Reports 2022](https://www.infoq.com/minibooks/2022-infoq-trends-reports/)”. This report gathers input from different InfoQ editors (who work in different industries and collaborate with a wide variety of people that publish articles throughout the year). This reports cover different areas and provide a good reference overview of exciting and important trends that are highly relevant for people and organizations designing and building software.
