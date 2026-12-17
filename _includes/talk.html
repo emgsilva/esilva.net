@@ -23,9 +23,7 @@
   <details class="mod-media"{% if include.compact %} open{% endif %}>
     <summary>{% if t.video %}Video and slides{% else %}Slides{% endif %}</summary>
     <div class="mod-embeds">
-      {%- if t.video == "soon" %}
-      <p class="mod-embed mod-embed--soon">Video coming soon</p>
-      {%- elsif t.video %}
+      {%- if t.video %}
       <div class="mod-embed"><iframe src="{{ t.video }}" title="Video: {{ t.title | escape }}" loading="lazy" allowfullscreen allow="encrypted-media"></iframe></div>
       {%- endif %}
       {%- if t.slides %}

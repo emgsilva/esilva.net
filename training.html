@@ -65,7 +65,7 @@ redirect_from:
     <div class="mod-talks">
       {%- for t in site.data.signature_talks %}
       <div class="mod-talk">
-        <div><b>{{ t.title }}</b><span class="mod-talk__where">{{ t.where }} · <a href="/talks/#{{ t.talk }}">Video and slides</a></span></div>
+        <div><b>{{ t.title }}</b><span class="mod-talk__where">{{ t.where }} · {% assign row = site.data.talks | where: "id", t.talk | first %}<a href="/talks/#{{ t.talk }}">{% if row.video %}Video and slides{% else %}Slides{% endif %}</a></span></div>
         {% include book-talk-button.html title=t.title %}
       </div>
       {%- endfor %}
