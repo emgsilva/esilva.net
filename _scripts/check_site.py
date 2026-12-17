@@ -128,6 +128,9 @@ def main():
             if frag and target in pages and frag not in pages[target].ids \
                     and 'http-equiv="refresh"' not in open(target, encoding="utf-8", errors="replace").read(2000):
                 problems.append("%s: missing anchor #%s on %s" % (rel, frag, os.path.relpath(target, SITE)))
+        raw = open(full, encoding="utf-8", errors="replace").read()
+        if 'http-equiv="refresh"' not in raw[:2000] and "wrapper wrapper--wide" not in raw:
+            errors.append("%s: page not on the wide layout (wrapper--wide)" % rel)
         if not shared:
             continue
         text = " ".join(p.text)
