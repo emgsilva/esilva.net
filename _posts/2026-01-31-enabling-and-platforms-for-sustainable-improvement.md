@@ -26,7 +26,7 @@ This article is a deep dive into several foundational organizational dynamics pa
 
 ### Table of Contents
 
-- [Modern Organizations MUST learn and improve fast(er)](#modern-organizations-must-learn-and-improve-fast(er))
+- [Modern Organizations MUST learn and improve fast(er)](#modern-organizations-must-learn-and-improve-faster)
   - [Most organizations are not innovating sustainably](#most-organizations-are-not-innovating-sustainably)
   - [Sustainable continuous improvement as a competitive advantage](#sustainable-continuous-improvement-as-a-competitive-advantage)
 - [Needs \=\> Skills \& Capabilities \=\> Response thinking model](#needs--skills--capabilities--response-thinking-model)
@@ -436,7 +436,7 @@ That transition effectively happened as a "collaboration" between the people per
 
 The example I shared in the previous section is a great illustration of how platforms emerge from teams' actual needs, while leveraging stream-aligned teams and Enabling Activities along that journey.
 
-I have seen this pattern manifest multiple times across different contexts. I discuss it at length in this podcast episode with Jabe Bloom [<a href="#enablingplatforms-podcast">EnablingPlatforms-Podcast</a>]. The latest version of the Team Topologies book also explains how ING Bank uses this pattern in its platform discovery approach, leveraging stream-aligned teams' challenges to drive the first "validation" activities and to provide specific context that allows potential platform components to emerge. This natural, problem-driven emergence is powerful, and with the right Enabling Activities to support it, it can be a highly effective way to shape the platforms the organization needs to create the value it aims to create.
+I have seen this pattern manifest multiple times across different contexts. I discuss it at length in this podcast episode with Jabe Bloom [<a href="#emergentplatforms-podcast">EmergentPlatforms-Podcast</a>]. The latest version of the Team Topologies book also explains how ING Bank uses this pattern in its platform discovery approach, leveraging stream-aligned teams' challenges to drive the first "validation" activities and to provide specific context that allows potential platform components to emerge. This natural, problem-driven emergence is powerful, and with the right Enabling Activities to support it, it can be a highly effective way to shape the platforms the organization needs to create the value it aims to create.
 
 Bottom line: when platform capabilities emerge from the needs of the teams that have the problems the platform aims to support, there will be a clear understanding of the platform's actual needs. This emergent approach to platforms also has the advantage of naturally providing a clear "business case" for investing in platforms.
 
