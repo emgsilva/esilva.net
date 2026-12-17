@@ -23,6 +23,7 @@ $mod-embed-bg: #f2f4f7;        // placeholder behind video and slide players
 $mod-border-dashed: #c9d6e3;   // copyable text box (/about bio)
 $mod-legacy-text: #666;        // minima text colour, kept on posts and older pages
 $mod-font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+$mod-h1-size: clamp(1.9rem, 5vw, 2.6rem);   // page title (fluid)
 $mod-bp: 720px;
 $mod-wide: 1100px;
 $mod-reading: 960px;       // one text column width: articles, section intros and body text on every page

@@ -7,7 +7,7 @@
 	a { color: $mod-accent; }
 	p { color: $mod-body; margin: 0; }
 	h1, h2, h3 { color: $mod-ink; font-weight: 700; line-height: 1.15; margin: 0; letter-spacing: normal; }
-	h1 { font-size: clamp(1.9rem, 5vw, 2.6rem); }
+	h1 { font-size: $mod-h1-size; }
 	h2 { font-size: 1.6rem; }
 	h3 { font-size: 1.15rem; }
 	ul, ol { margin-left: 0; }
@@ -39,7 +39,9 @@
 	.mod-hero { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center; }
 	.mod-hero--top { align-items: start; }
 	.mod-hero--top .mod-hero__photo { margin-top: 6px; }
+	/* Logo mark: top aligned with the paragraph under the H1 (one H1 line plus the lead margin) */
 	.mod-hero__logo { display: block; width: 100%; max-width: 220px; height: auto; }
+	.mod-hero--top .mod-hero__logo { margin-top: calc(#{$mod-h1-size} * 1.15 + 14px); }
 	.mod-hero__photo { width: 100%; max-width: 260px; height: auto; aspect-ratio: 5 / 6; object-fit: cover; object-position: 50% 30%; border-radius: 14px; }
 
 	.mod-callout { display: flex; gap: 10px; align-items: flex-start; max-width: 62ch; margin-top: 18px; padding: 10px 14px; border-radius: 10px; background: $mod-tint; color: $mod-accent-ink; font-size: 0.95rem; }
