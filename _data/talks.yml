@@ -1,6 +1,6 @@
 # Talks on /talks (newest first). The id is the page anchor (/talks/#<id>): never change it.
 # topics: keys from _data/topics.yml. projects: st = Sociotechnical Architecture, et = Effective
-# Enabling Teams, at = Architecture Topologies, amet = AMET, ck = Circle K eMobility case study (shown on those pages).
+# Enabling Teams, at = Architecture Topologies, amet = AMET (shown on those project pages).
 # highlight: a signature talk. bookable: shows "Book this talk". video/slides: player URLs.
 
 - id: sag_2026
@@ -15,11 +15,11 @@
   slides: https://speakerdeck.com/player/38f53d735c7f4804a114808af0d5250c
 
 - id: ama_2026
-  title: "Circle K eMobility Journey Towards Effective Cross-functional Value"
+  title: "Circle K eMobility Journey Towards Effective Cross-functional Value Streams"
   where: "Agile meets Architecture 2026, with Guro Storal, March 2026"
   year: 2026
   topics: [A, O, E, M]
-  projects: [et, amet, ck]
+  projects: [et, amet]
   bookable: false
   video: https://www.youtube.com/embed/LfzxyRkoO1s?si=gmwtBnzKwIu5oCbp
   video_extra: https://www.youtube.com/embed/_ByDhOSI9iY?si=4L3p3eiYKfHIciDJ
@@ -40,10 +40,10 @@
 
 - id: ffc_2025
   title: "Circle K eMobility Journey Towards Effective Cross-functional Value Streams"
-  where: "FastFlowConf 2025, with Jan Solhoy, October 2025"
+  where: "FastFlowConf 2025, with Jan Solhøy, October 2025"
   year: 2025
   topics: [A, O, E, M]
-  projects: [et, amet, ck]
+  projects: [et, amet]
   bookable: false
   video: https://www.youtube.com/embed/0CV8NFoWUpM?si=KsJIQ2qyzoqsmj-w
   slides: https://speakerdeck.com/player/492aca94648644bdb0661572391a542b
