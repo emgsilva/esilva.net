@@ -1,6 +1,7 @@
 title: esilva.net
 author: Eduardo da Silva
 email: eduardo@esilva.net
+url: "https://esilva.net"   # absolute URLs for link previews and the sitemap
 description: "I help tech-enabled organizations build Modern Org Dynamics that can fully leverage AI to achieve fast, sustainable value creation. I have more than 20 years of experience in tech, 10 of them supporting multiple successful modernizations of org dynamics."
 # short line shown in the site footer (the full description above is used for link previews)
 footer_tagline: "I help tech-enabled organizations build Modern Org Dynamics."
@@ -32,6 +33,7 @@ permalink: /articles/:title
 plugins:
   - jekyll-feed
   - jekyll-redirect-from
+  - jekyll-sitemap
 
 whitelist: 
   - jekyll-redirect-from
