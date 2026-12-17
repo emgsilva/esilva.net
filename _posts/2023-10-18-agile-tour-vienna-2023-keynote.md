@@ -29,8 +29,5 @@ Below, you can find the video and slides of the talk.
 
 <br><br>
 
-<div style="border:1px dotted black; padding:1em; background-color: beige">
-    <h3><b>ℹ️ I offer consulting services and products on this topic</b></h3>
-    <p>If you are looking for help on these topics feel free to <a href="mailto:eduardo@esilva.net">contacting me</a>, and/or check my <a href="/consulting">consulting</a> and <a href="/products">products</a> pages for more details on how I may be of help.</p>
-</div>
+{% include offer-box.html %}
 <br>

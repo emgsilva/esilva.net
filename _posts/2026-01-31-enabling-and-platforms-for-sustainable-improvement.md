@@ -58,10 +58,7 @@ This article is a deep dive into several foundational organizational dynamics pa
   - [Towards sustainable architecture capability with Enabling + Platform patterns](#towards-sustainable-architecture-capability-with-enabling--platform-patterns)
 - [References](#references)
 
-<div style="border:1px dotted black; padding:1em; background-color: beige">
-    <h3><b>ℹ️ I offer consulting services and products on this topic</b></h3>
-    <p>If you are looking for help on these topics feel free to <a href="mailto:eduardo@esilva.net">contacting me</a>, and/or check my <a href="/consulting">consulting</a> and <a href="/products">products</a> pages for more details on how I may be of help.</p>
-</div>
+{% include offer-box.html %}
 
 ## Modern Organizations MUST learn and improve fast(er)
 
@@ -550,8 +547,5 @@ Over the past few years, I have applied the very same patterns (Enabling + Platf
 [OST] Open Systems Theory, https://opensystemstheory.org <a name="ost"> </a> <br>
 [Team Topologies] Team Topologies, https://teamtopologies.com <a name="team-topologies"> </a> <br>
 
-<div style="border:1px dotted black; padding:1em; background-color: beige">
-    <h3><b>ℹ️ I offer consulting services and products on this topic</b></h3>
-    <p>If you are looking for help on these topics feel free to <a href="mailto:eduardo@esilva.net">contacting me</a>, and/or check my <a href="/consulting">consulting</a> and <a href="/products">products</a> pages for more details on how I may be of help.</p>
-</div>
+{% include offer-box.html %}
 
