@@ -1,43 +1,71 @@
 ---
 layout: default
-title: About
+title: "About Eduardo da Silva, PhD"
+full_title: true
+description: "Independent consultant and trainer. I help tech-enabled organizations build Modern Org Dynamics that can fully leverage AI to achieve fast, sustainable value creation."
+image:
+  path: /assets/eduardo-headshot.jpg
+  width: 600
+  height: 720
+  alt: "Eduardo da Silva"
 permalink: /about/
+wide: true
 ---
 
-<div class="home">
-  <img src="/assets/about.png" width="60px" align="left" hspace="10px">
-  {% if page.title %}
-  <h1>{{ page.title }}</h1>
-  {% endif %}
+<div class="mod">
 
-  <img src="/assets/eduardo-about.jpg" width="250px" align="right" hspace="10px">
+  <section class="mod-section mod-hero">
+    <div>
+      <p class="mod-kicker">About</p>
+      <h1>Eduardo da Silva, PhD</h1>
+      <p class="mod-role">Independent consultant and trainer</p>
+      <p class="mod-lead">I help tech-enabled organizations build <b>Modern Org Dynamics</b> that can fully leverage AI to achieve fast, sustainable value creation. I have more than 20 years of experience in tech, 10 of them supporting multiple successful modernizations of org dynamics.</p>
+      <p class="mod-more"><a class="mod-textlink" href="#contact">Get in touch ↓</a></p>
+    </div>
+    <img class="mod-hero__photo" src="/assets/eduardo-headshot.jpg" alt="Eduardo da Silva" width="600" height="720">
+  </section>
 
-  <p>I am an independent consultant, trainer, coach, and advisor specializing in modernizing organizational dynamics, architecture, and leadership. I have a solid academic background (Ph.D. in Computer Science). I also have hands-on experience designing and building software-based products and the organizations and teams behind them.</p>
+  <section class="mod-section mod-split mod-split--about">
+    <aside>
+      <h3>In short</h3>
+      {% include author.html photo=false %}
+      <figure class="mod-figure"><img src="/assets/eduardo-talk-photo.jpg" alt="Eduardo da Silva giving a talk" width="1000" height="667" loading="lazy"><figcaption>On stage at a conference talk.</figcaption></figure>
+    </aside>
+    <div class="mod-story">
+      <h2>Background</h2>
+      <p>Since 2005, I have been a university researcher and teacher, consultant, trainer, tech lead, engineer and architect of software products, and I spent three years on my own startup as founder and CTO.</p>
+      <p>From 2017 to 2022, I was a Principal Tech Lead at <a href="https://bol.com">bol.com</a>, the biggest online retailer in the Netherlands and Belgium. There I led and participated in its transformation into a product-led organization, and kickstarted and led the Tech Leads Network.</p>
+      <p>Since then, I have worked as an independent consultant, trainer, coach and advisor, specializing in modernizing organizational dynamics, architecture and leadership. In tech-enabled organizations, the rate of change keeps increasing, and AI amplifies it, along with whatever they already are. I work with leaders and change agents to improve how they organize, work, modernize and continuously evolve their org dynamics.</p>
+      <p>I take a sociotechnical framing: a co-evolution of teams, org and technical systems, driven by customers, environment and business goals. I draw on Team Topologies, Domain-Driven Design, Wardley Mapping and Product Thinking, and on <a href="/projects/">my own projects</a>, such as Sociotechnical Architecture, Architecture Topologies, Effective Enabling Teams and AMET.</p>
+      <p>I am originally from Portugal, and now live in Amsterdam, Netherlands.</p>
+    </div>
+  </section>
 
-  <p>Since 2005, I have done a wide range of things. I have been a university researcher and teacher; consultant; trainer; tech lead; engineer, and architect of software products. I spent three years working on my startup as founder, CEO, lead engineer, and consultant. From 2017 to 2022, I was a Principal Tech Lead at <a href="https://bol.com">bol.com</a>, the biggest online retailer in the Netherlands and Belgium. There I led and participated in multiple vital initiatives, such as the transformation of data science from a central department into a “discipline”; transformation into a product-led organization (35+ products, 160+ product teams); and kickstarting and leading the Tech Leads Network - a network of 35+ Tech Leads in and across all the different products in the organization.</p>
+  <section class="mod-section">
+    <p class="mod-cta-line"><b>Want to work together?</b> See <a href="/training/">trainings</a>, <a href="/consulting/">consulting</a>, or the <a href="/newsletter/">Modern Org Dynamics newsletter</a>.</p>
+  </section>
 
-  <p>I currently work as an independent consultant. My mission is to help tech-enabled organizations modernize their technical systems and teams to achieve a sustainable, fast flow of value & change. I take a sociotechnical framing, i.e., a co-evolution of teams/org and technical systems - driven by customers, environment, and business goals. I coach, train, advise, and consult with organizations to help them understand, orient to, and execute modernization in these areas. I use different methods and techniques to do this. For example, Team Topologies (for which I am a <a href="https://teamtopologies.com/ttvp">Valued Practitioner - TTVP</a>), Domain-Driven Design (DDD), Wardley Mapping, and Product Thinking, among other things. I research, write, and often give talks on these topics (for more information, check <a href="http://esilva.net">esilva.net</a>).</p>
+  <section class="mod-section" id="contact">
+    <span id="contacts"></span>
+    <h2>Get in touch</h2>
+    <p class="mod-intro">Feel free to reach out if you are interested in my work and possible collaborations.</p>
+    <ul class="mod-contacts">
+      <li><b>Email</b><span><a href="mailto:eduardo@esilva.net">eduardo@esilva.net</a></span></li>
+      <li><b>LinkedIn</b><span><a href="https://www.linkedin.com/in/emgsilva" target="_blank" rel="noopener">linkedin.com/in/emgsilva</a></span></li>
+    </ul>
+    <p class="mod-intro">Exploring a collaboration? You can also <a href="{{ site.data.links.call }}" target="_blank" rel="noopener">book a free 30-minute call</a>.</p>
 
-  <p>I am originally from Portugal but now live in Amsterdam, Netherlands.</p>
+    <details class="mod-bio">
+      <summary>Short bio for event organizers</summary>
+      <p class="mod-small mod-note">For event pages and programs. Copy it as it is, or shorten it as you need.</p>
+      <div class="mod-btns mod-btns--tight"><button class="mod-btn mod-btn--sm" type="button" data-copy="#bio">Copy bio</button><span class="mod-small mod-small--inline" data-copy-status aria-live="polite"></span></div>
+      <div class="mod-bio__text" id="bio">
+        <p>Eduardo da Silva, PhD, is an independent consultant, trainer, coach and advisor, specializing in modernizing organizational dynamics, architecture and leadership. He helps tech-enabled organizations build Modern Org Dynamics that can fully leverage AI to achieve fast, sustainable value creation. He takes a sociotechnical systems framing, considering org/people, technical, product (customer and environment) and business perspectives. He is a Team Topologies Valued Practitioner (TTVP) and co-creator of the Architecture Modernization Enabling Team (AMET) pattern, with Nick Tune. He regularly speaks at events and writes about these topics at esilva.net and in the Modern Org Dynamics newsletter.</p>
+        <p>Since 2005, he has been an academic researcher, entrepreneur (founder of a startup), software engineer and architect, and consultant in multiple companies, from startups to scale-ups. From 2017 to 2022, he was a principal tech lead and sociotechnical architect for the largest online retailer in the Netherlands and Belgium (bol.com). He worked on various technical and organizational challenges to scale this product-led organization from 70 to 150+ product teams.</p>
+        <p>Eduardo has a PhD in Computer Science from the University of Twente in the Netherlands. He is originally from Portugal and now lives in Amsterdam.</p>
+      </div>
+      <p class="mod-small">Photos: <a href="/assets/eduardo-highres.jpg">headshot</a> · <a href="/assets/eduardo-talk-photo.png">conference photo 1</a> · <a href="/assets/eduardo-talk-photo-2.png">conference photo 2</a></p>
+    </details>
+  </section>
 
-  <h2>Short Bio</h2>
-
-  <p>Eduardo da Silva is an independent consultant specializing in modernizing organizational dynamics, architecture, and leadership. He is also a <a href="https://teamtopologies.com/ttvp">Team Topologies Valued Practitioner (TTVP)</a>. His work focuses on helping tech-enabled organizations modernize their technical systems and teams to achieve a sustainable, fast flow of value & change. He takes a sociotechnical systems framing, considering org/people, technical, product (customer and environment), and business perspectives. He regularly speaks at events and writes about these topics at <a href="http://esilva.net">esilva.net</a></p>
-
-  <p>Since 2005, he has been an academic researcher, entrepreneur (founder of a startup), software engineer/architect, and consultant in multiple companies (from startups to scale-ups). From 2017 to 2022, he was a principal tech lead and sociotechnical architect for the largest online retailer in the Netherlands and Belgium (bol.com). He worked on various technical and organizational challenges to scale this product-led organization from 70 to 150+ teams.</p>
-
-  <p>Eduardo has a Ph.D. in Computer Science from the University of Twente in the Netherlands. He is originally from Portugal but now lives in Amsterdam, Netherlands.</p>
-
-  <p>Photos: <a href="/assets/eduardo-highres.jpg">headshot</a>, <a href="/assets/eduardo-talk-photo.png">conference-photo-1</a>, <a href="/assets/eduardo-talk-photo-2.png">conference-photo-2</a></p>
-
-  <br>
-  <a name="contacts"></a>
-  <h2><b>📥 Contacts</b></h2>
-  <p>Feel free to reach out for any inquiries on my work and possible collaborations. Check my <a href="/consulting">consulting</a> page for all details about the topics and services I can offer.</p>
-  <ul>
-    <li>Email: <a href="mailto:eduardo@esilva.net">eduardo@esilva.net</a></li>
-    <li>Free 30 minutes check-in: <a href="https://calendly.com/esilva-net/30min"><b>book 30 minutes to check possible ways to collaborate</b></a></li>
-    <li>Twitter: <a href="https://www.twitter.com/emgsilva">@emgsilva</a> (you can Direct Message (DM) me on Twitter)</li>
-    <li>LinkedIn: <a href="https://www.linkedin.com/in/emgsilva">https://www.linkedin.com/in/emgsilva</a></li>
-  </ul>
 </div>
