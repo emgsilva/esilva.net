@@ -1,0 +1,94 @@
+---
+layout: default
+title: "Modern Org Dynamics training: ECM, MOD4AI and talks"
+full_title: true
+description: "Trainings for leaders and change agents to learn the skills, principles and practices to improve how they organize, work, modernize and continuously evolve their org dynamics. Always applied to your own context, with no toy examples."
+permalink: /training/
+wide: true
+redirect_from:
+  - /products/
+  - /products/architecture-as-enabling-team
+  - /products/enabling-architecture-thinking
+  - /products/becoming-enabling-architect
+  - /products/effective-architecture-topologies
+  - /products/effective-enabling-teams
+  - /products/sociotech-architecture-modernization
+  - /products/team-topologies-leaders
+---
+
+<div class="mod">
+
+  <section class="mod-section">
+    <p class="mod-kicker">Modern Org Dynamics training</p>
+    <h1>Learn the skills to build modern org dynamics</h1>
+    <p class="mod-lead">In tech-enabled organizations, the rate of change keeps increasing, and AI amplifies it, along with whatever they already are. These trainings help leaders and change agents <b>learn the skills, principles and practices</b> to improve how they organize, work, modernize and continuously evolve their org dynamics.</p>
+    <aside class="mod-callout">{% include icon-info.html %}<span>Training helps you learn the skills, principles and practices. Also want help addressing the most relevant constraints and building the capabilities in your organization? <a href="/consulting/">See consulting →</a></span></aside>
+  </section>
+
+  <section class="mod-section">
+    <h2>Two flagship trainings, two ways in</h2>
+    <p class="mod-intro">Both cover how we organize, work, modernize and continuously evolve our org dynamics, always applied to your own context, with no toy examples. They differ in how you learn: learn principles and practices, or work on your own challenges.</p>
+    <div class="mod-grid mod-grid--flag">
+      <div class="mod-card mod-card--accent">
+        <div class="mod-card__tag">Work on your own challenges · interest list open</div>
+        <h3>Enabling Continuous Modernization (ECM)</h3>
+        <p>Big modernization projects should be the exception, not the rule. A journey on your own organization's challenges: get modernization moving, then make it continuous.</p>
+        <p class="mod-card__meta">Two-month online cohort · 4 × 3h sessions + 4 × 2h case clinics · max 12 people · first cohort Q1 2027 · €1,250 (early bird €1,000)</p>
+        <p class="mod-card__built"><b>Built on:</b> AMET and enabling activities, ADRs, RFCs, the advice process, platforms</p>
+        <div class="mod-btns"><a class="mod-btn" href="/continuous-modernization#interest">Join the interest list</a></div>
+        <p class="mod-card__meta">Also available in-company, on request. <a href="https://tally.so/r/{{ site.data.forms.ecm_company }}" target="_blank" rel="noopener">Ask about it</a></p>
+      </div>
+      <div class="mod-card">
+        <div class="mod-card__tag">Learn principles and practices · available from Q1 2027</div>
+        <h3>MOD4AI: Modern Org Dynamics for AI</h3>
+        <p>Principles and practices to get into the modern org dynamics that let your organization leverage AI, instead of amplifying debt and messiness.</p>
+        <p class="mod-card__meta">In-company training: 1-day intro or 2-day deep dive, for up to 12 people. Public trainings and deeper journey formats, such as a cohort, to follow.</p>
+        <p class="mod-card__built"><b>Built on:</b> org dynamics, structures, operating models, leadership, Team Topologies, Architecture Topologies</p>
+        <div class="mod-btns"><a class="mod-btn" href="/mod4ai#interest">Register interest</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mod-section" id="talks">
+    <h2>Talks &amp; inspiration sessions</h2>
+    <p class="mod-intro">Bring one of these talks to your event or company, as a keynote or an inspiration session with Q&amp;A.</p>
+    <div class="mod-talks">
+      {%- for t in site.data.signature_talks %}
+      <div class="mod-talk">
+        <div><b>{{ t.title }}</b><span class="mod-talk__where">{{ t.where }} · <a href="/talks/#{{ t.talk }}">Video and slides</a></span></div>
+        {% include book-talk-button.html title=t.title %}
+      </div>
+      {%- endfor %}
+    </div>
+    <p class="mod-more"><a class="mod-textlink" href="/talks/">All talks, slides and videos</a></p>
+    <p class="mod-fees">Each talk can be tailored to your context: light tailoring after a short call is included, bigger adaptations on request. Fees depend on the format and location. Free or reduced for community and non-profit events. When I travel to you, the talk can be combined with more activities, such as a panel discussion, a workshop or a session with your team.</p>
+  </section>
+
+  <section class="mod-section">
+    <div class="mod-card mod-card--narrow">
+      <div class="mod-card__tag">Self-paced video course · Team Topologies Academy</div>
+      <h3>Effective Enabling Teams</h3>
+      <p>Created with Manuel Pais, co-author of Team Topologies. Learn at your own pace how enabling teams help your organization learn missing skills and onboard new capabilities faster, without becoming a bottleneck.</p>
+      <div class="mod-btns"><a class="mod-btn" href="{{ site.data.links.video_course }}" target="_blank" rel="noopener">Check the video course</a></div>
+      <p class="mod-card__meta">Code eduardo15off for 15% off.</p>
+    </div>
+  </section>
+
+  <section class="mod-section">
+    <h3>Custom workshops on request</h3>
+    <p class="mod-intro">Need something different? I design custom workshops for companies and events, building on the themes of my work, trainings and talks. <a href="/about/#contact">Get in touch</a>.</p>
+  </section>
+
+  <section class="mod-section mod-split">
+    <div>
+      <h3>Modern Org Dynamics newsletter</h3>
+      <p class="mod-intro">{{ site.data.newsletter.pitch }}</p>
+      <div class="mod-btns"><a class="mod-btn" href="/newsletter/">Check newsletter</a></div>
+    </div>
+    <div>
+      <h3>Why me</h3>
+      {% include author.html %}
+    </div>
+  </section>
+
+</div>

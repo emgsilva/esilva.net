@@ -1,0 +1,17 @@
+# Signature talks on /training (in this order). Each one can be booked with the "Book a talk" form.
+# title: the name in the booking form. where: where it was given. talk: anchor of the row on /talks.
+- title: "Enabling + Platforms = Sustainable Continuous Improvement"
+  where: "Kandddinsky 2025"
+  talk: kddd_2025
+- title: "Architecture Modernization Enabling Team (AMET)"
+  where: "Software Architecture Gathering 2026 · related talks with Nick Tune at Agile meets Architecture 2025 and Kandddinsky 2024"
+  talk: sag_2026
+- title: "Towards Architecture Topologies for Sustainable Fast Flow of Change"
+  where: "Opening keynote Agile meets Architecture 2023 · Craft-Conf 2023 · NewCrafts 2024"
+  talk: agilemeetsarchitecture_2023
+- title: "Towards Sustainable Learning, Designing and Decision-making"
+  where: "Opening keynote Agile Tour Vienna 2023 · CraftConf 2024"
+  talk: agiletourvienna_2023
+- title: "Introduction to Sociotechnical Architecture"
+  where: "bol.com Spaces Summit 2020 · DDD Europe 2021"
+  talk: sociotechnical-spaces_summit_2020
