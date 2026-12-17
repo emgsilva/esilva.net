@@ -1,0 +1,36 @@
+{%- comment -%}
+  One talk row from _data/talks.yml. Parameter: talk.
+  The row id is the old /talks anchor, so links like /talks/#kddd_2025 keep working;
+  site.js opens the players when the URL points at the row.
+{%- endcomment -%}
+{%- assign t = include.talk -%}
+{%- capture topic_keys -%}{{ t.topics | join: " " }}{% if t.highlight %} hl{% endif %}{%- endcapture -%}
+<li class="mod-talkrow" id="{{ t.id }}" data-topics="{{ topic_keys | strip }}">
+  <div>
+    <h3><a class="mod-talkrow__hash" href="/talks/#{{ t.id }}" aria-label="Link to this talk">#</a> {{ t.title }}</h3>
+    <p class="mod-talk__where">{{ t.where }}</p>
+    {% include topic-tags.html topics=t.topics highlight=t.highlight %}
+    {%- if t.links %}
+    <p class="mod-talkrow__links"><span>Related:</span>{% for l in t.links %} <a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+    {%- endif %}
+  </div>
+  {%- if t.bookable %}
+  {% include book-talk-button.html title=t.title %}
+  {%- endif %}
+  <details class="mod-media">
+    <summary>{% if t.video %}Video and slides{% else %}Slides{% endif %}</summary>
+    <div class="mod-embeds">
+      {%- if t.video == "soon" %}
+      <p class="mod-embed mod-embed--soon">Video coming soon</p>
+      {%- elsif t.video %}
+      <div class="mod-embed"><iframe src="{{ t.video }}" title="Video: {{ t.title | escape }}" loading="lazy" allowfullscreen allow="encrypted-media"></iframe></div>
+      {%- endif %}
+      {%- if t.slides %}
+      <div class="mod-embed"><iframe src="{{ t.slides }}" title="Slides: {{ t.title | escape }}" loading="lazy" allowfullscreen allow="encrypted-media"></iframe></div>
+      {%- endif %}
+      {%- if t.video_extra %}
+      <div class="mod-embed"><iframe src="{{ t.video_extra }}" title="Podcast interview" loading="lazy" allowfullscreen allow="encrypted-media"></iframe></div>
+      {%- endif %}
+    </div>
+  </details>
+</li>

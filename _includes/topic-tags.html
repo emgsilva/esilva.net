@@ -1,0 +1,12 @@
+{%- comment -%}
+  Topic tags for one item. Parameters: topics (list of keys), highlight (true for a Highlight tag).
+{%- endcomment -%}
+{%- if include.topics.size > 0 or include.highlight -%}
+<p class="mod-tags">
+  {%- if include.highlight %}<span class="mod-tags__hl">★ Highlight</span>{% endif -%}
+  {%- for key in include.topics -%}
+    {%- assign topic = site.data.topics | where: "key", key | first -%}
+    {%- if topic %}<span>{{ topic.name }}</span>{% endif -%}
+  {%- endfor -%}
+</p>
+{%- endif -%}

@@ -1,0 +1,13 @@
+{%- comment -%}
+  Topic filter chips, handled by assets/js/site.js (data-filter).
+  Parameters: label (aria label), all (text of the "all" chip), highlights (true to add a Highlights chip).
+{%- endcomment -%}
+<div class="mod-chips" role="group" aria-label="{{ include.label }}">
+  <button type="button" data-filter="" aria-pressed="true">{{ include.all }}</button>
+  {%- if include.highlights %}
+  <button type="button" data-filter="hl" aria-pressed="false">★ Highlights</button>
+  {%- endif %}
+  {%- for t in site.data.topics %}
+  <button type="button" data-filter="{{ t.key }}" aria-pressed="false">{{ t.name }}</button>
+  {%- endfor %}
+</div>

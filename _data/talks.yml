@@ -1,0 +1,220 @@
+# Talks on /talks (newest first). The id is the page anchor (/talks/#<id>): never change it.
+# topics: keys from _data/topics.yml. projects: st = Sociotechnical Architecture, et = Effective
+# Enabling Teams, at = Architecture Topologies, amet = AMET (shown on those project pages).
+# highlight: a signature talk. bookable: shows "Book this talk". video/slides: player URLs.
+
+- id: sag_2026
+  title: "Architecture Modernization Enabling Team (AMET)"
+  where: "Software Architecture Gathering 2026, November 2026"
+  year: 2026
+  topics: [A, M, E]
+  projects: [et, at, amet]
+  highlight: true
+  bookable: true
+  video: soon
+  slides: https://speakerdeck.com/player/38f53d735c7f4804a114808af0d5250c
+
+- id: ama_2026
+  title: "Circle K eMobility Journey Towards Effective Cross-functional Value"
+  where: "Agile meets Architecture 2026, with Guro Storal, March 2026"
+  year: 2026
+  topics: [A, O, E, M]
+  projects: [et, amet]
+  bookable: false
+  video: https://www.youtube.com/embed/LfzxyRkoO1s?si=gmwtBnzKwIu5oCbp
+  video_extra: https://www.youtube.com/embed/_ByDhOSI9iY?si=4L3p3eiYKfHIciDJ
+  slides: https://speakerdeck.com/player/707c774c510140d1b24962eb6a79d994
+  links:
+    - { label: "Podcast interview", url: https://software-architektur.tv/2026/03/11/episode306.html }
+
+- id: kddd_2025
+  title: "Enabling + Platforms = Sustainable Continuous Improvement"
+  where: "Kandddinsky 2025, October 2025"
+  year: 2025
+  topics: [A, M, E]
+  projects: [et, amet]
+  highlight: true
+  bookable: true
+  video: https://www.youtube.com/embed/eBRn9wXL050?si=AonY4q8FSVTXQExy
+  slides: https://speakerdeck.com/player/3c2d2cf77bfa46dda75e2a8b77c6f4d3
+
+- id: ffc_2025
+  title: "Circle K eMobility Journey Towards Effective Cross-functional Value Streams"
+  where: "FastFlowConf 2025, with Jan Solhoy, October 2025"
+  year: 2025
+  topics: [A, O, E, M]
+  projects: [et, amet]
+  bookable: false
+  video: https://www.youtube.com/embed/0CV8NFoWUpM?si=KsJIQ2qyzoqsmj-w
+  slides: https://speakerdeck.com/player/492aca94648644bdb0661572391a542b
+
+- id: ama_2025
+  title: "Towards Effective Execution of Architecture Modernization"
+  where: "Agile meets Architecture 2025, with Nick Tune, April 2025"
+  year: 2025
+  topics: [M, E]
+  projects: [amet]
+  bookable: false
+  video: https://www.youtube.com/embed/1DgrySggdCE?si=iV-P2kFowXgKQ__0
+  slides: https://speakerdeck.com/player/1e594c916d4c4d5abe2b11deffe6fee4
+
+- id: kandddinsky_2024
+  title: "Memoirs of an Architecture Modernization Facilitator"
+  where: "Closing Keynote Kandddinsky 2024, with Nick Tune, October 2024"
+  year: 2024
+  topics: [M, E]
+  projects: [amet]
+  bookable: false
+  video: https://www.youtube.com/embed/wwU0Skjw72Q?si=g4s2jBXT8s6OQlu-
+  slides: https://speakerdeck.com/player/e4d598a7b85e4956b2aea3812bc57489
+
+- id: kandddinsky-eduardo-avraham_2024
+  title: "Building an Organizational Brain"
+  where: "Kandddinsky 2024, with Avraham Poupko, October 2024"
+  year: 2024
+  topics: [A, O]
+  projects: [st]
+  bookable: false
+  video: https://www.youtube.com/embed/kxTnZJgvF-A?si=T0MY7rRANJgjNi0_
+  slides: https://speakerdeck.com/player/8d51b56d624241b69a3fec6664e787e0
+
+- id: craftconf_2024
+  title: "Towards Sustainable Learning, Designing and Decision-making"
+  where: "CraftConf 2024, May 2024"
+  year: 2024
+  topics: [S, O]
+  projects: [st, at]
+  highlight: true
+  bookable: true
+  video: https://www.youtube.com/embed/Ck5sZQKwuX4?si=jwnINJezdYDagNSp
+  slides: https://speakerdeck.com/player/f43b1bcbbf7e491099717832373a9c09
+
+- id: newcrafts_2024
+  title: "Towards Architecture Topologies for Sustainable Fast Flow of Change"
+  where: "NewCrafts 2024, May 2024"
+  year: 2024
+  topics: [S]
+  projects: [at]
+  highlight: true
+  bookable: true
+  video: https://www.youtube.com/embed/xKvDpYkTNfA?si=vava9hPNfQrGwlvp
+  slides: https://speakerdeck.com/player/f43b1bcbbf7e491099717832373a9c09
+
+- id: agilemeetsarchitecture_2023
+  title: "Towards Architecture Topologies for Sustainable Fast Flow of Change"
+  where: "Opening Keynote Agile meets Architecture, October 2023"
+  year: 2023
+  topics: [S]
+  projects: [st, at, amet]
+  highlight: true
+  bookable: true
+  video: https://www.youtube.com/embed/0tCCMguP3yo?si=yHaHYAIoOQnrzpy5
+  slides: https://speakerdeck.com/player/16f98aed7ba749be80bdc341d9be1c96
+
+- id: agiletourvienna_2023
+  title: "Towards Sustainable Learning, Designing and Decision-making"
+  where: "Opening Keynote Agile Tour Vienna, September 2023"
+  year: 2023
+  topics: [S, O]
+  projects: [st, at, amet]
+  highlight: true
+  bookable: true
+  video: https://www.youtube.com/embed/2281OTB-Ds8?si=0gTQ9w1i80Z1rJW7
+  slides: https://speakerdeck.com/player/3f0fd03db78b4b55a00706181e75bf7c
+
+- id: fastflowconf_2023
+  title: "Supporting a Sustainable Fast Flow of Change with Effective Enabling Teams"
+  where: "FastFlowConf, May 2023"
+  year: 2023
+  topics: [E]
+  projects: [et, at]
+  bookable: true
+  video: https://www.youtube.com/embed/E6gLh_X0A0c
+  slides: https://speakerdeck.com/player/73da634417064387916347061aec500d
+
+- id: craftconf_2023
+  title: "Towards Architecture Topologies for Sustainable Fast Flow of Change"
+  where: "Craft-Conf, May 2023"
+  year: 2023
+  topics: [S]
+  projects: [at]
+  bookable: true
+  video: https://www.youtube.com/embed/2HOvm2MYZrs
+  slides: https://speakerdeck.com/player/f1e94db46b014b93aea4e1c12efe2cca
+
+- id: kandddinsky_2022
+  title: "Architect(ure) as Enabler of Organization’s Sustainable Flow of Change"
+  where: "Kandddinsky 2022, October 2022"
+  year: 2022
+  topics: [S, O]
+  projects: [st, et, at]
+  bookable: true
+  video: https://www.youtube.com/embed/5oTIWo2706E
+  slides: https://speakerdeck.com/player/6d2fc0ce9ffd4050822f297749e8cd2e
+
+- id: sociotech-thinking-arch-motivation
+  title: "Sociotechnical Thinking and Architecture - Motivation and Traits"
+  where: "September 2022"
+  year: 2022
+  topics: [S]
+  projects: [st]
+  bookable: true
+  slides: https://speakerdeck.com/player/8d8e99c990eb4389aee15179995643aa
+
+- id: sociotechnical-devopslisbon_2021
+  title: "Scaling & Evolving Tech-enabled Orgs Using Sociotechnical Architecture & Systems Thinking"
+  where: "DevOpsLisbon Meetup, March 2021"
+  year: 2021
+  topics: [S, O]
+  projects: [st]
+  bookable: true
+  video: https://www.youtube.com/embed/f57wd_GeXhI
+  slides: https://speakerdeck.com/player/e6dd7add01084d4593fa1a53e4226e00
+  links:
+    - { label: "Blog post", url: /articles/evolve_tech_orgs_using_sociotech }
+    - { label: "InfoQ interview", url: https://www.infoq.com/articles/devops-not-enough-scaling-tech-driven-organizations/ }
+
+- id: sociotechnical-dddeu_2021
+  title: "Sociotechnical Architecture as Enabler of Product Thinking"
+  where: "Domain-Driven Design Europe (DDD EU) 2021, February 2021"
+  year: 2021
+  topics: [S]
+  projects: [st]
+  bookable: true
+  video: https://www.youtube.com/embed/gTQFmsVkghk
+  slides: https://speakerdeck.com/player/bac72403572048f9bf308e36a2ca7228
+  links:
+    - { label: "Blog post", url: /articles/sociotech_arch_enabling_prod_thinking }
+
+- id: sociotechnical-spaces_summit_2020
+  title: "Intro to Sociotechnical Architecture: co-designing technical & organizational architecture to maximize impact"
+  where: "Spaces Summit 2020, bol.com Internal Tech Community Conference"
+  year: 2020
+  topics: [M, O, S]
+  projects: [st]
+  highlight: true
+  bookable: true
+  video: https://www.youtube.com/embed/ekMPm78KFj0
+  slides: https://speakerdeck.com/player/33c668f6bd7249a5b237e8d0f4621d2f
+  links:
+    - { label: "Blog post", url: /sociotechnical/sociotechnical-architecture_why-and-what.html }
+
+- id: well_rounded_product_teams-spaces_summit_2019
+  title: "Agile... we are not there yet! Let's get closer with well rounded product teams"
+  where: "Spaces Summit 2019, bol.com Internal Tech Community Conference"
+  year: 2019
+  topics: [O]
+  bookable: false
+  video: https://www.youtube.com/embed/ZeupQmwvoa0
+  slides: https://speakerdeck.com/player/9fe73f019e3b4efc8913359d1cb1de1f
+
+- id: zoom_out_think-spaces_summit_2018
+  title: "Stop Smashing your Keyboard! Zoom out! Think!"
+  where: "Spaces Summit 2018, bol.com Internal Tech Community Conference"
+  year: 2018
+  topics: [A, S]
+  bookable: false
+  video: https://www.youtube.com/embed/FCqn9iHU9xo
+  slides: https://speakerdeck.com/player/61ab8f4b949842f68fd5fad6bc167653
+  links:
+    - { label: "Blog post", url: /everyone-architects/stop-smashing-zoom-out-think.html }

@@ -1,0 +1,7 @@
+# Topics for the filters and tags on /talks and /articles.
+# key: used in _data/talks.yml and in a post's "topics:" front matter. name: shown on chips and tags.
+- { key: A, name: "Org Dynamics" }
+- { key: M, name: "Continuous modernization" }
+- { key: E, name: "Enabling and platforms" }
+- { key: O, name: "Org structures and leadership" }
+- { key: S, name: "Sociotechnical and Topologies" }
