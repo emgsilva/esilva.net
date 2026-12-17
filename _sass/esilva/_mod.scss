@@ -111,8 +111,9 @@
 
 	/* Lists with topic filters (/talks, /articles) */
 	.mod-nl { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-top: 12px; padding: 6px 12px; border: 1px solid $mod-line; border-radius: 999px; background: $mod-band; font-size: 0.875rem; color: $mod-mute; }
-	.mod-nl::before { content: "\2709"; color: $mod-accent; }
 	.mod-nl a { font-weight: 600; text-decoration: none; }
+	.mod-nlicon { display: inline-block; width: 36px; height: auto; margin-right: 10px; vertical-align: middle; }
+	.mod-nl .mod-nlicon { width: 30px; margin-right: 0; }
 	.mod-nl + h2 { margin-top: 32px; }
 	.mod-list { margin: 10px 0 0; padding-left: 20px; max-width: $mod-reading; }
 	.mod-list li { margin: 4px 0; }
