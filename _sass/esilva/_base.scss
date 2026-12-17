@@ -1,0 +1,36 @@
+// Site-wide base: legacy .home wrapper (older pages), .cta button, footer, wide layout and nav.
+/* Landing page styles (home) */
+.home {
+	max-width: $mod-wide;
+	margin: 0 auto;
+	padding: 36px 20px;
+	font-family: $mod-font;
+	color: $mod-ink;
+}
+
+.cta {
+	display: inline-block;
+	background: $mod-accent;
+	color: $mod-on-accent;
+	padding: 10px 16px;
+	border-radius: 8px;
+	text-decoration: none;
+	font-weight: 600;
+}
+
+footer {
+	margin-top: 40px;
+	padding-top: 18px;
+	border-top: 1px solid $mod-rule;
+	color: $mod-legacy-text;
+}
+
+/* Wide pages (front matter "wide: true") use the 1100px content width */
+.wrapper--wide { max-width: calc(#{$mod-wide} - (#{$spacing-unit} * 2)); }
+.site-header .wrapper, .site-footer .wrapper { max-width: calc(#{$mod-wide} - (#{$spacing-unit} * 2)); }
+
+/* Site header: one row of main pages */
+.site-nav .page-link.is-current { color: $mod-accent; font-weight: 600; }
+
+/* Footer tagline */
+.footer-col-3 p { color: $mod-mute; }

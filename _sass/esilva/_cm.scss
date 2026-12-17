@@ -1,0 +1,396 @@
+// Course pages (ECM /continuous-modernization and /mod4ai). Scoped under .cm.
+/* Enabling Continuous Modernization landing page (/continuous-modernization).
+   Everything is scoped under .cm so no other page is affected. */
+.cm {
+	$cm-accent: $mod-accent;
+
+	a { color: $cm-accent; }
+
+	h2 {
+		margin: 0 0 8px 0;
+		font-size: 1.6rem;
+		font-weight: 700;
+		color: $mod-ink;
+	}
+	h3 {
+		margin: 0 0 6px 0;
+		font-size: 1.15rem;
+		font-weight: 700;
+		color: $mod-ink;
+	}
+	p { color: $mod-body; }
+
+	.cm-eyebrow {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 8px 12px;
+		margin: 0 0 12px 0;
+	}
+	.cm-label {
+		font-size: 0.9rem;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
+		color: $cm-accent;
+	}
+	.cm-tag {
+		padding: 2px 10px;
+		border-radius: 999px;
+		background: $mod-tint;
+		color: $mod-accent-ink;
+		font-size: 0.875rem;
+		font-weight: 600;
+	}
+
+	.cm-title {
+		margin: 0 0 20px 0;
+		font-size: clamp(1.9rem, 5vw, 2.6rem);
+		font-weight: 700;
+		line-height: 1.15;
+		color: $mod-ink;
+	}
+	.cm-title__name {
+		display: block;
+		margin-bottom: 6px;
+		color: $cm-accent;
+		text-decoration: underline;
+		text-decoration-thickness: 3px;
+		text-underline-offset: 8px;
+	}
+
+	.cm-hero__grid,
+	.cm-cards,
+	.cm-columns,
+	.cm-interest__grid {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 20px;
+	}
+
+	.cm-lead {
+		margin: 0 0 20px 0;
+		font-size: 1.1rem;
+		line-height: 1.6;
+	}
+	.cm-intro { margin: 0 0 20px 0; }
+	.cm-small {
+		margin: 8px 0 0 0;
+		font-size: 0.875rem;
+		color: $mod-mute;
+	}
+
+	.cm-actions {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 10px 16px;
+		margin: 0;
+	}
+	.cm-btn {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		box-sizing: border-box;
+		min-height: 44px;
+		padding: 10px 18px;
+		border-radius: 8px;
+		font-weight: 600;
+		text-decoration: none;
+	}
+	a.cta,
+	a.cta:visited { color: $mod-on-accent; }
+	a.cta:hover { background: $mod-accent-hover; text-decoration: none; }
+	a.cm-btn--outline,
+	a.cm-btn--outline:visited {
+		border: 2px solid $cm-accent;
+		background: transparent;
+		color: $cm-accent;
+	}
+	a.cm-btn--outline:hover { background: $mod-tint; text-decoration: none; }
+	.cm-textlink {
+		display: inline-flex;
+		align-items: center;
+		min-height: 44px;
+		text-decoration: underline;
+	}
+
+	.cm-price {
+		padding: 20px;
+		border: 1px solid $mod-line;
+		border-radius: 10px;
+		background: $mod-bg;
+
+		p { margin: 0; }
+		.cm-price__cohort { margin-bottom: 12px; }
+	}
+	.cm-price__label {
+		font-size: 0.875rem;
+		font-weight: 600;
+		color: $mod-mute;
+	}
+	.cm-price__amount {
+		font-size: 2.4rem;
+		font-weight: 700;
+		line-height: 1.2;
+		color: $mod-ink;
+	}
+	.cm-price__unit {
+		font-size: 0.875rem;
+		color: $mod-mute;
+	}
+	.cm-price .cm-price__early {
+		margin-top: 12px;
+		padding: 8px 10px;
+		border-radius: 6px;
+		background: $mod-tint;
+		font-size: 0.9rem;
+		color: $mod-accent-ink;
+	}
+	.cm-price .cm-price__text {
+		margin-top: 12px;
+		font-size: 0.95rem;
+	}
+	.cm-price .cm-price__group {
+		margin-top: 12px;
+		padding-top: 12px;
+		border-top: 1px solid $mod-rule;
+		font-size: 0.875rem;
+		color: $mod-mute;
+	}
+
+	.cm-section {
+		margin-top: 48px;
+		padding-top: 32px;
+		border-top: 1px solid $mod-rule;
+	}
+
+	.cm-card {
+		padding: 20px;
+		border: 1px solid $mod-line;
+		border-radius: 10px;
+		background: $mod-bg;
+
+		p:last-child { margin-bottom: 0; }
+	}
+	.cm-card--accent {
+		border: 2px solid $cm-accent;
+	}
+	.cm-card__number {
+		margin: 0 0 6px 0;
+		font-size: 0.95rem;
+		font-weight: 700;
+		letter-spacing: 0.06em;
+		color: $cm-accent;
+	}
+
+	.cm-columns {
+		margin-top: 28px;
+
+		p { margin: 0; }
+	}
+
+	.cm-outcomes { margin-top: 28px; }
+	.cm-checklist {
+		display: grid;
+		grid-template-columns: 1fr;
+		gap: 8px 28px;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+
+		li {
+			position: relative;
+			margin: 0;
+			padding-left: 30px;
+			color: $mod-body;
+		}
+		li::before {
+			content: "\2713";
+			position: absolute;
+			left: 0;
+			top: 1px;
+			width: 20px;
+			height: 20px;
+			border-radius: 50%;
+			background: $mod-tint;
+			color: $cm-accent;
+			font-size: 0.8rem;
+			font-weight: 700;
+			line-height: 20px;
+			text-align: center;
+		}
+	}
+
+	.cm-runs {
+		margin-top: 28px;
+
+		> p { margin: 0 0 16px 0; }
+	}
+
+	/* Program timeline: a vertical line of steps, the same on every screen size */
+	.cm-vt {
+		position: relative;
+		margin: 0;
+		padding: 20px;
+		border-radius: 10px;
+		background: $mod-band;
+		list-style: none;
+
+		&::before {
+			content: "";
+			position: absolute;
+			left: 27px;
+			top: 30px;
+			bottom: 30px;
+			width: 2px;
+			background: $mod-timeline-line;
+		}
+
+		> li {
+			position: relative;
+			display: grid;
+			grid-template-columns: 1fr;
+			gap: 4px 16px;
+			margin: 0;
+			padding: 0 0 16px 30px;
+
+			&::before {
+				content: "";
+				position: absolute;
+				left: 0;
+				top: 5px;
+				box-sizing: border-box;
+				width: 16px;
+				height: 16px;
+				border-radius: 50%;
+				border: 2px solid $cm-accent;
+				background: $mod-band;
+			}
+			&:last-child { padding-bottom: 0; }
+		}
+		> li.cm-vt__phase::before { background: $cm-accent; }
+		> li.cm-vt__edge::before { border-style: dashed; border-color: $mod-timeline-edge; }
+	}
+	.cm-vt__when {
+		margin: 0;
+		font-size: 0.8rem;
+		font-weight: 700;
+		letter-spacing: 0.04em;
+		text-transform: uppercase;
+		color: $mod-mute;
+
+		span {
+			display: block;
+			color: $cm-accent;
+		}
+	}
+	.cm-vt__items {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 6px 8px;
+		margin: 0;
+		color: $mod-body;
+	}
+	.cm-vt__chip {
+		padding: 4px 10px;
+		border-radius: 999px;
+		background: $mod-tint;
+		color: $mod-accent-ink;
+		font-size: 0.875rem;
+		white-space: nowrap;
+
+		b { font-weight: 700; }
+	}
+	.cm-vt__chip--session {
+		background: $cm-accent;
+		color: $mod-on-accent;
+	}
+	.cm-vt__chip--other {
+		background: $mod-chip-neutral;
+		color: $mod-ink;
+	}
+
+	.cm-highlight {
+		margin: 28px 0 0 0;
+		padding: 14px 16px;
+		border-left: 4px solid $cm-accent;
+		border-radius: 0 8px 8px 0;
+		background: $mod-band;
+		font-weight: 600;
+		color: $mod-ink;
+	}
+
+	.cm-card__outcome {
+		margin: 12px 0 0 0;
+		padding-top: 12px;
+		border-top: 1px solid $mod-border-soft;
+		font-size: 0.95rem;
+	}
+	.cm-price .cm-price__team {
+		margin: 10px 0 0 0;
+		font-size: 0.9rem;
+	}
+
+	.cm-faq details {
+		border-bottom: 1px solid $mod-border-soft;
+		padding: 12px 0;
+	}
+	.cm-faq details:first-of-type { border-top: 1px solid $mod-border-soft; }
+	.cm-faq summary {
+		cursor: pointer;
+		font-weight: 600;
+	}
+	.cm-faq details p { margin: 10px 0 0 0; }
+
+	.cm-interest__grid { margin-top: 12px; }
+	.cm-form iframe {
+		display: block;
+		border: 0;
+	}
+	.cm-company {
+		padding: 20px;
+		border: 1px solid $mod-line;
+		border-radius: 10px;
+		align-self: start;
+	}
+
+	@media (min-width: $mod-bp) {
+		.cm-hero__grid { grid-template-columns: minmax(0, 1fr) 250px; align-items: start; }
+		.cm-cards { grid-template-columns: 1fr 1fr; }
+		.cm-columns { grid-template-columns: repeat(2, 1fr); }
+		.cm-checklist { grid-template-columns: repeat(2, 1fr); }
+		.cm-vt > li { grid-template-columns: 150px 1fr; align-items: baseline; }
+		.cm-interest__grid { grid-template-columns: minmax(0, 1fr) 250px; }
+	}
+}
+
+/* cm-related (MOD4AI crosslink under Who it is for, 7 Dec) */
+.cm .cm-columns p.cm-related{margin-top:14px;padding-top:12px;border-top:1px solid $mod-border-soft;font-size:.95rem;color:$mod-mute}
+
+/* session topics in the timeline (7 Dec, option A) */
+.cm .cm-vt__sess{flex-basis:100%;display:block;margin:2px 0 8px}
+.cm .cm-vt__sess .cm-vt__title{display:block;color:$mod-ink;margin-top:4px}
+.cm .cm-vt__sess .cm-vt__desc{display:block;font-size:.95rem;color:$mod-mute}
+
+/* real cases list under the Learn intro (7 Dec) */
+.cm ul.cm-cases{margin:0 0 20px 20px}
+.cm .cm-cards + .cm-intro{margin-top:24px}
+.cm ul.cm-cases li{margin:0 0 6px}
+
+/* MOD4AI page additions to .cm (format box options and the three steps) */
+.cm .cm-opts { margin: 8px 0 10px; border-top: 1px solid $mod-line; }
+.cm .cm-opts div { display: flex; align-items: baseline; gap: 10px; padding: 5px 0; border-bottom: 1px solid $mod-line; }
+.cm .cm-opts dt { min-width: 4em; font-weight: 600; color: $mod-ink; }
+.cm .cm-opts dd { margin: 0; color: $mod-mute; }
+.cm ol.cm-steps { display: grid; grid-template-columns: 1fr; gap: 16px; margin: 10px 0 0; padding: 0; list-style: none; counter-reset: st; }
+.cm ol.cm-steps li { counter-increment: st; padding-top: 10px; border-top: 2px solid $mod-accent; color: $mod-body; }
+.cm ol.cm-steps li b { display: block; margin-bottom: 4px; color: $mod-ink; }
+.cm ol.cm-steps li b::before { content: counter(st) ". "; color: $mod-accent; }
+.cm ol.cm-steps li span { display: block; }
+@media (min-width: $mod-bp) { .cm ol.cm-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Text instead of a price in the format box, and a narrower form column (MOD4AI) */
+.cm .cm-price__amount--text { font-size: 1.3rem; }
+.cm .cm-form--narrow { max-width: 560px; }

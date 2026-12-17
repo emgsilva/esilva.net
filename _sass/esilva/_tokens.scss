@@ -1,0 +1,26 @@
+// Design tokens (design system v0.1, decided 17 Dec 2026).
+// One place for colours and the breakpoint; partials use these, not raw hex values.
+$mod-accent: #0066cc;
+$mod-accent-hover: #0055aa;
+$mod-accent-ink: #004c99;
+$mod-ink: #222;
+$mod-body: #333;
+$mod-mute: #555;
+$mod-line: #e6e6e6;
+$mod-rule: #efefef;
+$mod-band: #f5f8fc;
+$mod-tint: #e8f1fb;
+$mod-border-soft: #dde6f0;
+$mod-bg: #fff;
+$mod-on-accent: #fff;      // text on $mod-accent
+$mod-timeline-line: #d5e3f3;
+$mod-timeline-edge: #8aa6c4;   // decoration only (2.4:1 on $mod-band)
+$mod-chip-neutral: #e4e8ee;
+$mod-note-bg: #fff4d6;         // "matches your filter" on topic tags
+$mod-note-ink: #5a4500;
+$mod-embed-bg: #f2f4f7;        // placeholder behind video and slide players
+$mod-border-dashed: #c9d6e3;   // copyable text box (/about bio)
+$mod-legacy-text: #666;        // minima text colour, kept on posts and older pages
+$mod-font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+$mod-bp: 720px;
+$mod-wide: 1100px;
