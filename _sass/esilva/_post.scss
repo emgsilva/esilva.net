@@ -20,7 +20,7 @@
 		h2 { font-size: 1.35rem; }
 		h3 { font-size: 1.15rem; }
 		h4 { font-size: 1rem; }
-		a { color: $mod-accent; }
+		a { color: $mod-accent; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
 		strong, b { color: $mod-ink; }
 		img, iframe { max-width: 100%; }
 		img { height: auto; }

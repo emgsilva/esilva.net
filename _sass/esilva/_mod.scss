@@ -59,7 +59,7 @@
 	.mod-challenges .mod-card h3 { min-height: 0; }
 
 	.mod-elems { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 18px; }
-	.mod-elems a { display: block; padding: 14px 16px; border: 1px solid $mod-line; border-radius: 10px; color: $mod-ink; text-decoration: none; font-weight: 600; }
+	.mod-elems a { display: block; padding: 14px 16px; border: 1px solid $mod-line; border-radius: 10px; color: $mod-accent; text-decoration: none; font-weight: 600; }
 	.mod-elems a:hover { border-color: $mod-accent; }
 	.mod-elems small { display: block; margin-top: 2px; color: $mod-mute; font-size: 0.85rem; font-weight: 400; }
 
@@ -134,8 +134,8 @@
 	/* One article row (/articles) */
 	.mod-postrow { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 18px; }
 	.mod-postrow > div { flex: 1 1 24em; }
-	.mod-postrow a { font-weight: 600; color: $mod-ink; text-decoration: none; }
-	.mod-postrow a:hover { color: $mod-accent; text-decoration: underline; }
+	.mod-postrow a { font-weight: 600; text-decoration: none; }
+	.mod-postrow a:hover { text-decoration: underline; }
 	.mod-postrow > span { flex: none; font-size: 0.875rem; color: $mod-mute; white-space: nowrap; }
 
 	/* Project pages (_layouts/project.html) and /projects */
@@ -149,11 +149,13 @@
 	.mod-callout__links a:hover { text-decoration: underline; }
 	.mod-section[id] { scroll-margin-top: 16px; }
 	.mod-section h2 + .mod-rowlist, .mod-section h2 + .mod-intro { margin-top: 14px; }
+	/* Links inside running text are underlined, so they read as links without relying on colour */
+	.mod-text a, .mod-intro a, .mod-lead a, .mod-list a, .mod-story a, .mod-fees a, .mod-facts a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
 	.mod-text { margin-top: 12px; max-width: 72ch; color: $mod-body; }
-	.mod-linkrow a { font-weight: 600; color: $mod-ink; text-decoration: none; }
-	.mod-linkrow a:hover { color: $mod-accent; text-decoration: underline; }
+	.mod-linkrow a { font-weight: 600; text-decoration: none; }
+	.mod-linkrow a:hover { text-decoration: underline; }
 	.mod-linkrow > span { display: block; max-width: 75ch; margin-top: 2px; font-size: 0.875rem; color: $mod-mute; }
-	.mod-linkrow > span a { font-weight: 400; color: $mod-accent; }
+	.mod-linkrow > span a { font-weight: 400; }
 	.mod-rowlist > li.mod-rowgroup { padding: 18px 0 2px; border-bottom: 0; font-size: 0.8rem; font-weight: 600; color: $mod-label; }
 	.mod-figure--wide { max-width: 900px; }
 	.mod-figure--tall { max-width: 560px; }
@@ -162,8 +164,8 @@
 	.mod-figure--wide img, .mod-figure--tall img { aspect-ratio: auto; object-fit: contain; border-radius: 0; }
 	.mod-card__since { font-size: 0.8rem; font-weight: 600; color: $mod-label; }
 	.mod-card__def { font-style: italic; }
-	.mod-projectrow h3 a { color: $mod-ink; text-decoration: none; }
-	.mod-projectrow h3 a:hover { color: $mod-accent; }
+	.mod-projectrow h3 a, .mod-card h3 a { text-decoration: none; }
+	.mod-projectrow h3 a:hover, .mod-card h3 a:hover { text-decoration: underline; }
 	.mod-projectrow p { margin-top: 4px; max-width: 75ch; font-size: 0.95rem; }
 
 	.mod-details { margin-top: 14px; border-top: 1px solid $mod-line; }
@@ -175,7 +177,7 @@
 	.mod-talkrow { display: grid; grid-template-columns: 1fr; gap: 8px 18px; align-items: start; scroll-margin-top: 16px; }
 	.mod-talkrow:target { background: linear-gradient(90deg, $mod-tint, transparent 70%); }
 	.mod-talkrow h3 { font-size: 1rem; }
-	.mod-talkrow__hash { margin-right: 2px; color: $mod-mute; font-weight: 400; text-decoration: none; }
+	.mod-talkrow__hash { margin-right: 2px; font-weight: 400; text-decoration: none; }
 	.mod-talkrow__links { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 6px; font-size: 0.875rem; }
 	.mod-talkrow__links span { color: $mod-mute; }
 	.mod-talkrow .mod-btn { justify-self: start; }

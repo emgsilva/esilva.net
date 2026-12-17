@@ -6,9 +6,11 @@ $text-color: #666666;
 $grey-color-light: #A2A2A2;
 $grey-color-dark: #656565;
 
+@import "esilva/tokens";
+$brand-color: $mod-accent;   // minima links (older pages) use the same link blue
+
 @import "{{ site.theme }}";
 
-@import "esilva/tokens";
 @import "esilva/base";
 @import "esilva/cm";
 @import "esilva/mod";

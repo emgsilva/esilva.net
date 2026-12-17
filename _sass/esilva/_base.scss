@@ -29,6 +29,9 @@ footer {
 .wrapper--wide { max-width: calc(#{$mod-wide} - (#{$spacing-unit} * 2)); }
 .site-header .wrapper, .site-footer .wrapper { max-width: calc(#{$mod-wide} - (#{$spacing-unit} * 2)); }
 
+/* One link colour everywhere: visited links keep it too */
+a:visited { color: $mod-accent; }
+
 /* Site header: one row of main pages */
 .site-nav .page-link.is-current { color: $mod-accent; font-weight: 600; }
 
