@@ -1,6 +1,6 @@
 {%- comment -%}
   One talk row from _data/talks.yml. Parameters: talk; compact=true (one talk on a page) hides the # link, topic tags,
-  related links and extra video, and shows video and slides open, stacked full width.
+  related links and extra video, and shows video and slides open.
   The row id is the old /talks anchor, so links like /talks/#kddd_2025 keep working;
   site.js opens the players when the URL points at the row.
 {%- endcomment -%}
@@ -22,7 +22,7 @@
   {%- endif %}
   <details class="mod-media"{% if include.compact %} open{% endif %}>
     <summary>{% if t.video %}Video and slides{% else %}Slides{% endif %}</summary>
-    <div class="mod-embeds{% if include.compact %} mod-embeds--stack{% endif %}">
+    <div class="mod-embeds">
       {%- if t.video == "soon" %}
       <p class="mod-embed mod-embed--soon">Video coming soon</p>
       {%- elsif t.video %}
