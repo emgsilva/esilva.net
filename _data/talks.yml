@@ -25,7 +25,7 @@
   video_extra: https://www.youtube.com/embed/_ByDhOSI9iY?si=4L3p3eiYKfHIciDJ
   slides: https://speakerdeck.com/player/707c774c510140d1b24962eb6a79d994
   links:
-    - { label: "Podcast interview", url: https://software-architektur.tv/2026/03/11/episode306.html }
+    - { label: "Podcast interview", url: "https://software-architektur.tv/2026/03/11/episode306.html" }
 
 - id: kddd_2025
   title: "Enabling + Platforms = Sustainable Continuous Improvement"
@@ -171,8 +171,8 @@
   video: https://www.youtube.com/embed/f57wd_GeXhI
   slides: https://speakerdeck.com/player/e6dd7add01084d4593fa1a53e4226e00
   links:
-    - { label: "Blog post", url: /articles/evolve_tech_orgs_using_sociotech }
-    - { label: "InfoQ interview", url: https://www.infoq.com/articles/devops-not-enough-scaling-tech-driven-organizations/ }
+    - { label: "Blog post", url: "/articles/evolve_tech_orgs_using_sociotech" }
+    - { label: "InfoQ interview", url: "https://www.infoq.com/articles/devops-not-enough-scaling-tech-driven-organizations/" }
 
 - id: sociotechnical-dddeu_2021
   title: "Sociotechnical Architecture as Enabler of Product Thinking"
@@ -184,7 +184,7 @@
   video: https://www.youtube.com/embed/gTQFmsVkghk
   slides: https://speakerdeck.com/player/bac72403572048f9bf308e36a2ca7228
   links:
-    - { label: "Blog post", url: /articles/sociotech_arch_enabling_prod_thinking }
+    - { label: "Blog post", url: "/articles/sociotech_arch_enabling_prod_thinking" }
 
 - id: sociotechnical-spaces_summit_2020
   title: "Intro to Sociotechnical Architecture: co-designing technical & organizational architecture to maximize impact"
@@ -197,7 +197,7 @@
   video: https://www.youtube.com/embed/ekMPm78KFj0
   slides: https://speakerdeck.com/player/33c668f6bd7249a5b237e8d0f4621d2f
   links:
-    - { label: "Blog post", url: /sociotechnical/sociotechnical-architecture_why-and-what.html }
+    - { label: "Blog post", url: "/sociotechnical/sociotechnical-architecture_why-and-what.html" }
 
 - id: well_rounded_product_teams-spaces_summit_2019
   title: "Agile... we are not there yet! Let's get closer with well rounded product teams"
@@ -217,4 +217,4 @@
   video: https://www.youtube.com/embed/FCqn9iHU9xo
   slides: https://speakerdeck.com/player/61ab8f4b949842f68fd5fad6bc167653
   links:
-    - { label: "Blog post", url: /everyone-architects/stop-smashing-zoom-out-think.html }
+    - { label: "Blog post", url: "/everyone-architects/stop-smashing-zoom-out-think.html" }

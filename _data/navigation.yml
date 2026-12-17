@@ -1,8 +1,8 @@
 # Main navigation (site header), in order. url must end with "/" to match page.url.
-- { title: Training, url: /training/ }
-- { title: Consulting, url: /consulting/ }
-- { title: Newsletter, url: /newsletter/ }
-- { title: Articles, url: /articles/ }
-- { title: Talks, url: /talks/ }
-- { title: Projects, url: /projects/ }
-- { title: About, url: /about/ }
+- { title: Training, url: "/training/" }
+- { title: Consulting, url: "/consulting/" }
+- { title: Newsletter, url: "/newsletter/" }
+- { title: Articles, url: "/articles/" }
+- { title: Talks, url: "/talks/" }
+- { title: Projects, url: "/projects/" }
+- { title: About, url: "/about/" }
