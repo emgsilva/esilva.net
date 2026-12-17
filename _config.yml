@@ -53,11 +53,6 @@ defaults:
       type: posts
     values:
       nav: Articles
-      wide: true
-  - scope:
-      path: "tla"
-    values:
-      wide: true
   - scope:
       path: "projects"
     values:

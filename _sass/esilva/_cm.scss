@@ -394,3 +394,4 @@
 /* Text instead of a price in the format box, and a narrower form column (MOD4AI) */
 .cm .cm-price__amount--text { font-size: 1.3rem; }
 .cm .cm-form--narrow { max-width: 560px; }
+.cm p { max-width: $mod-reading; }   // text column width, same as the .mod pages

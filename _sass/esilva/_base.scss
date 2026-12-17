@@ -25,7 +25,7 @@ footer {
 	color: $mod-legacy-text;
 }
 
-/* Wide pages (front matter "wide: true") use the 1100px content width */
+/* Every page uses the wide wrapper (_layouts/default.html): 1100px content width */
 .wrapper--wide { max-width: calc(#{$mod-wide} - (#{$spacing-unit} * 2)); }
 .site-header .wrapper, .site-footer .wrapper { max-width: calc(#{$mod-wide} - (#{$spacing-unit} * 2)); }
 
