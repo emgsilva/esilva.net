@@ -31,6 +31,9 @@
       {%- if t.slides %}
       <div class="mod-embed"><iframe src="{{ t.slides }}" title="Slides: {{ t.title | escape }}" loading="lazy" allowfullscreen allow="encrypted-media"></iframe></div>
       {%- endif %}
+      {%- if t.video_extra %}
+      <div class="mod-embed"><iframe src="{{ t.video_extra }}" title="Podcast interview" loading="lazy" allowfullscreen allow="encrypted-media"></iframe></div>
+      {%- endif %}
     </div>
   </details>
 </li>
