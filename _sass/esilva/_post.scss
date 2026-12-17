@@ -13,6 +13,7 @@
 		font-size: 1.0625rem;
 		line-height: 1.65;
 		color: $mod-body;
+		overflow-wrap: break-word;   // long URLs must not widen the page on phones
 
 		h1, h2, h3, h4 { margin: 1.8em 0 0.6em; font-weight: 700; line-height: 1.25; letter-spacing: normal; color: $mod-ink; }
 		h1 { font-size: 1.6rem; }
@@ -23,6 +24,7 @@
 		strong, b { color: $mod-ink; }
 		img, iframe { max-width: 100%; }
 		img { height: auto; }
+		table { display: block; max-width: 100%; overflow-x: auto; }
 		blockquote { padding-left: 16px; border-left: 4px solid $mod-border-soft; font-size: inherit; font-style: normal; letter-spacing: normal; color: $mod-mute; }
 	}
 }
