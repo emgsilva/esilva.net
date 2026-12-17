@@ -15,7 +15,7 @@
 	.mod-section { margin-top: 48px; padding-top: 32px; border-top: 1px solid $mod-rule; }
 	.mod-section:first-child { margin-top: 0; padding-top: 8px; border-top: 0; }
 
-	.mod-kicker { margin: 0 0 10px 0; font-size: 0.9rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: $mod-accent; }
+	.mod-kicker { margin: 0 0 10px 0; font-size: 0.9rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: $mod-label; }
 	.mod-kicker a { text-decoration: none; }
 	.mod-role { margin-top: 8px; font-size: 1.15rem; font-weight: 500; color: $mod-ink; }
 	.mod-lead { margin-top: 14px; max-width: 66ch; font-size: 1.15rem; line-height: 1.6; color: $mod-body; }
@@ -48,7 +48,7 @@
 	.mod-grid { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 20px; }
 	.mod-card { display: flex; flex-direction: column; gap: 10px; padding: 20px; border: 1px solid $mod-line; border-radius: 10px; background: $mod-bg; }
 	.mod-card--accent { border: 2px solid $mod-accent; }
-	.mod-card__tag { font-size: 0.85rem; font-weight: 600; color: $mod-accent; }
+	.mod-card__tag { font-size: 0.85rem; font-weight: 600; color: $mod-label; }
 	.mod-card__meta, .mod-card .mod-card__meta { font-size: 0.875rem; color: $mod-mute; }
 	.mod-card__built { font-size: 0.875rem; color: $mod-mute; }
 	.mod-card__built b { color: $mod-ink; font-weight: 600; }
@@ -154,13 +154,13 @@
 	.mod-linkrow a:hover { color: $mod-accent; text-decoration: underline; }
 	.mod-linkrow > span { display: block; max-width: 75ch; margin-top: 2px; font-size: 0.875rem; color: $mod-mute; }
 	.mod-linkrow > span a { font-weight: 400; color: $mod-accent; }
-	.mod-rowlist > li.mod-rowgroup { padding: 18px 0 2px; border-bottom: 0; font-size: 0.8rem; font-weight: 600; color: $mod-accent; }
+	.mod-rowlist > li.mod-rowgroup { padding: 18px 0 2px; border-bottom: 0; font-size: 0.8rem; font-weight: 600; color: $mod-label; }
 	.mod-figure--wide { max-width: 900px; }
 	.mod-figure--tall { max-width: 560px; }
 	.mod-figure--wide, .mod-figure--tall { margin-inline: auto; }
 	.mod-figure--wide figcaption, .mod-figure--tall figcaption { text-align: center; }
 	.mod-figure--wide img, .mod-figure--tall img { aspect-ratio: auto; object-fit: contain; border-radius: 0; }
-	.mod-card__since { font-size: 0.8rem; font-weight: 600; color: $mod-accent; }
+	.mod-card__since { font-size: 0.8rem; font-weight: 600; color: $mod-label; }
 	.mod-card__def { font-style: italic; }
 	.mod-projectrow h3 a { color: $mod-ink; text-decoration: none; }
 	.mod-projectrow h3 a:hover { color: $mod-accent; }

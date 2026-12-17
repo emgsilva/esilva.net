@@ -1,8 +1,9 @@
 // Design tokens (design system v0.1, decided 17 Dec 2026).
 // One place for colours and the breakpoint; partials use these, not raw hex values.
-$mod-accent: #0066cc;
-$mod-accent-hover: #0055aa;
-$mod-accent-ink: #004c99;
+$mod-accent: #2563eb;       // links, buttons and anything clickable (5.2:1 on white)
+$mod-accent-hover: #1d4ed8;
+$mod-accent-ink: #1e40af;   // text on $mod-tint (callouts, status pill)
+$mod-label: #5b6b82;        // kickers, eyebrows, card tags: never clickable, so not the link blue
 $mod-ink: #222;
 $mod-body: #333;
 $mod-mute: #555;
