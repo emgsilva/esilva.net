@@ -1,5 +1,5 @@
 {%- comment -%}
-  One talk row from _data/talks.yml. Parameters: talk; compact=true hides the topic tags.
+  One talk row from _data/talks.yml. Parameters: talk; compact=true hides the # link and the topic tags.
   The row id is the old /talks anchor, so links like /talks/#kddd_2025 keep working;
   site.js opens the players when the URL points at the row.
 {%- endcomment -%}
@@ -7,7 +7,7 @@
 {%- capture topic_keys -%}{{ t.topics | join: " " }}{% if t.highlight %} hl{% endif %}{%- endcapture -%}
 <li class="mod-talkrow" id="{{ t.id }}" data-topics="{{ topic_keys | strip }}">
   <div>
-    <h3><a class="mod-talkrow__hash" href="/talks/#{{ t.id }}" aria-label="Link to this talk">#</a> {{ t.title }}</h3>
+    <h3>{% unless include.compact %}<a class="mod-talkrow__hash" href="/talks/#{{ t.id }}" aria-label="Link to this talk">#</a> {% endunless %}{{ t.title }}</h3>
     <p class="mod-talk__where">{{ t.where }}</p>
     {%- unless include.compact %}
     {% include topic-tags.html topics=t.topics highlight=t.highlight %}
