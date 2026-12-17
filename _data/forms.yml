@@ -1,0 +1,7 @@
+# Tally form ids, used by the pages as {{ site.data.forms.<name> }}.
+# Links: https://tally.so/r/<id> (full page) or https://tally.so/embed/<id> (embed).
+challenge: LDGXMv      # "Share your challenge" (/consulting), pre-fills ?interest=
+mod4ai: J1RLko         # MOD4AI interest list (/mod4ai)
+talk: EqXNbo           # "Book a talk" (/training, /talks), pre-fills ?talk=
+ecm_interest: RWoM6d   # ECM interest list (/continuous-modernization)
+ecm_company: xVDDMv    # ECM in-company request (/training, ECM page)

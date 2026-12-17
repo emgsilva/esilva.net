@@ -1,0 +1,5 @@
+# External links used on several pages, as {{ site.data.links.<name> }}.
+call: https://calendly.com/esilva-net/30min                              # free 30-minute call
+newsletter_subscribe: https://modernorgdynamics.substack.com/subscribe   # Modern Org Dynamics newsletter
+newsletter_archive: https://modernorgdynamics.substack.com/archive
+video_course: https://academy.teamtopologies.com/courses/effective-enabling-teams

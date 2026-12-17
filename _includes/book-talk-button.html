@@ -1,0 +1,4 @@
+{%- comment -%}
+  "Book this talk" button: opens the Book a talk form with the talk pre-filled. Parameter: title.
+{%- endcomment -%}
+<a class="mod-btn mod-btn--ghost mod-btn--sm" href="https://tally.so/r/{{ site.data.forms.talk }}?talk={{ include.title | url_encode | replace: '+', '%20' }}" target="_blank" rel="noopener">Book this talk</a>

@@ -1,0 +1,25 @@
+{%- comment -%}
+  Shared credential list from _data/author.yml.
+  Use: {% include author.html %} for the photo + list block (Why me, About the author),
+  or {% include author.html photo=false %} for the list alone (/about).
+{%- endcomment -%}
+{%- assign a = site.data.author -%}
+{%- if include.photo == false -%}
+<ul class="mod-facts">
+  {%- for f in a.facts %}
+  <li>{{ f }}</li>
+  {%- endfor %}
+</ul>
+{%- else -%}
+<div class="mod-author">
+  <figure>
+    <img src="{{ a.photo }}" alt="{{ a.photo_alt }}" loading="lazy">
+    <figcaption><b>{{ a.name }}</b><span>{{ a.role }}</span></figcaption>
+  </figure>
+  <ul>
+    {%- for f in a.facts %}
+    <li>{{ f }}</li>
+    {%- endfor %}
+  </ul>
+</div>
+{%- endif -%}

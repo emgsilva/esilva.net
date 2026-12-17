@@ -1,0 +1,10 @@
+# Modern Org Dynamics newsletter.
+# pitch: the one-line description, shown on home, /training and /newsletter.
+pitch: "Every two weeks, in five minutes: one idea or insight from my work on modern org dynamics, plus two or three resources from pioneers and practitioners worth your time."
+
+# Issues shown on /newsletter (newest first).
+# Issues live on Substack (https://modernorgdynamics.substack.com). Add one entry per issue:
+# - title: "Issue title"
+#   date: 2027-01-14
+#   url: https://modernorgdynamics.substack.com/p/...
+issues: []

@@ -1,0 +1,15 @@
+# Shared credential list ("In short" on /about, "Why me" on /training and
+# /consulting, "About the author" on /newsletter). Decided by Eduardo, 11 Dec 2026.
+# Edit here once; every page that includes _includes/author.html follows.
+name: "Eduardo da Silva, PhD"
+role: "Independent consultant and trainer"
+photo: /assets/eduardo-talk-photo.jpg
+photo_alt: "Eduardo da Silva giving a talk"
+facts:
+  - "Experienced organization consultant, with multiple successful modernizations of org dynamics over the past 10 years"
+  - "Former Principal Tech Lead at bol.com (2017-2022), leading the transformation into a product-led organization (150+ product teams); before that, startup founder and CTO"
+  - "Sociotechnical architect, with more than 20 years in tech as software engineer and architect"
+  - 'Writing for years about enabling teams, sociotechnical architecture and org dynamics, in <a href="/articles/">articles</a> here on esilva.net'
+  - 'Conference keynote speaker (Agile meets Architecture, Agile Tour Vienna), with <a href="/talks/">talks</a> at DDD Europe, Craft-Conf and NewCrafts'
+  - "Team Topologies Valued Practitioner (TTVP) and co-creator of the Architecture Modernization Enabling Team (AMET) pattern, with Nick Tune"
+  - "PhD in Computer Science, University of Twente"
