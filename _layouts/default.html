@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: "en" }}">
+  {%- comment -%}
+    Copy of the minima 2.5 default layout. Pages with "wide: true" in their
+    front matter use the 1100px content width of the shared .mod style.
+  {%- endcomment -%}
+
+  {%- include head.html -%}
+
+  <body>
+
+    {%- include header.html -%}
+
+    <main class="page-content" aria-label="Content">
+      <div class="wrapper{% if page.wide %} wrapper--wide{% endif %}">
+        {{ content }}
+      </div>
+    </main>
+
+    {%- include footer.html -%}
+
+    <script src="{{ "/assets/js/site.js" | relative_url }}" defer></script>
+
+  </body>
+
+</html>

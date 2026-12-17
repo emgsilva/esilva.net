@@ -1,0 +1,36 @@
+---
+layout: default
+---
+{%- comment -%}
+  Project pages (/sociotechnical, /enabling-teams, /architecture-topologies, /amet, ...).
+  Front matter: title, since ("Since 2019" or "2018"), lead (also the description),
+  sections (list of {id, label} for the jump links), closing (training | amet, optional), parent ({url, label} for a sub-page).
+  The page body holds the sections; talks come from _data/talks.yml via _includes/project-talks.html.
+{%- endcomment -%}
+<div class="mod">
+  <section class="mod-section">
+    <p class="mod-crumb">{% if page.parent %}<a href="{{ page.parent.url }}">← {{ page.parent.label }}</a>{% else %}<a href="/projects/">← Projects</a>{% endif %}</p>
+    <p class="mod-kicker">{{ page.since }}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="mod-lead">{{ page.lead }}</p>
+    {%- if page.sections %}
+    <nav class="mod-jump" aria-label="On this page">
+      {%- for s in page.sections %}<a href="#{{ s.id }}">{{ s.label }}</a>{% endfor -%}
+    </nav>
+    {%- endif %}
+    {%- if page.closing == "training" %}
+    <div class="mod-callout mod-callout--action">
+      <span>This work is one of the building blocks of my trainings and consulting.</span>
+      <span class="mod-callout__links"><a href="/training/">Training →</a><a href="/consulting/">Consulting →</a></span>
+    </div>
+    {%- elsif page.closing == "amet" %}
+    <div class="mod-callout mod-callout--action">
+      <span>When and how to set up an AMET is part of the <b>Enabling Continuous Modernization</b> training, and of my consulting.</span>
+      <span class="mod-callout__links"><a href="/continuous-modernization">Enabling Continuous Modernization →</a><a href="/consulting/">Consulting →</a></span>
+    </div>
+    {%- endif %}
+  </section>
+
+  {{ content }}
+
+</div>

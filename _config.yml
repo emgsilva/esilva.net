@@ -1,8 +1,9 @@
 title: esilva.net
 author: Eduardo da Silva
 email: eduardo@esilva.net
-description: > # this means to ignore newlines until "baseurl:"
-  Independent consulting & resources on modernization/improvement of organization dynamics, architecture and leadership → scaling sustainable fast flow of value & change.
+description: "I help tech-enabled organizations build Modern Org Dynamics that can fully leverage AI to achieve fast, sustainable value creation. I have more than 20 years of experience in tech, 10 of them supporting multiple successful modernizations of org dynamics."
+# short line shown in the site footer (the full description above is used for link previews)
+footer_tagline: "I help tech-enabled organizations build Modern Org Dynamics."
 
 # social links
 twitter_username: emgsilva
@@ -17,18 +18,6 @@ show_excerpts: false
 
 # google analytics configs
 google_analytics: G-JBKWZPQ4KP
-
-# pages to show on header
-header_pages:
-  - projects/sociotechnical/sociotechnical.html
-  - projects/architecture-topologies/architecture-topologies.html
-  - projects/enabling-teams/enabling-teams.html
-  - consulting.html
-  - articles.html 
-  - tla_insights.html
-  - projects.html
-  - talks.html
-  - about.html
 
 # Build settings
 theme: minima
@@ -49,3 +38,32 @@ whitelist:
 
 feed:
   path: feed.xml
+
+# link previews (jekyll-seo-tag, rendered by minima's head)
+twitter:
+  username: emgsilva
+  card: summary_large_image
+# defaults: link-preview image for every page; "nav" marks the header item of pages
+# that are not in the header themselves (posts, project pages, course pages).
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      nav: Articles
+  - scope:
+      path: "projects"
+    values:
+      nav: Projects
+  - scope:
+      path: "products"
+    values:
+      nav: Training
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/esilva-share.jpg
+        width: 1200
+        height: 630
+        alt: "Eduardo da Silva, PhD: Modern Org Dynamics"
