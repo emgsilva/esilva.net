@@ -18,9 +18,9 @@
 	.mod-kicker { margin: 0 0 10px 0; font-size: 0.9rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: $mod-label; }
 	.mod-kicker a { text-decoration: none; }
 	.mod-role { margin-top: 8px; font-size: 1.15rem; font-weight: 500; color: $mod-ink; }
-	.mod-lead { margin-top: 14px; max-width: 66ch; font-size: 1.15rem; line-height: 1.6; color: $mod-body; }
+	.mod-lead { margin-top: 14px; max-width: $mod-reading; font-size: 1.15rem; line-height: 1.6; color: $mod-body; }
 	.mod-lead b { color: $mod-ink; font-weight: 600; }
-	.mod-intro { margin-top: 10px; max-width: 72ch; color: $mod-mute; }
+	.mod-intro { margin-top: 10px; max-width: $mod-reading; color: $mod-mute; }
 	.mod-small { margin-top: 10px; font-size: 0.875rem; color: $mod-mute; }
 
 	.mod-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 22px; }
@@ -75,7 +75,7 @@
 	.mod-talk { display: grid; grid-template-columns: 1fr; gap: 8px 18px; align-items: start; padding: 14px 0; border-bottom: 1px solid $mod-line; }
 	.mod-talk b { color: $mod-ink; }
 	.mod-talk__where { display: block; font-size: 0.875rem; color: $mod-mute; }
-	.mod-fees { margin-top: 14px; max-width: 72ch; font-size: 0.95rem; color: $mod-mute; }
+	.mod-fees { margin-top: 14px; max-width: $mod-reading; font-size: 0.95rem; color: $mod-mute; }
 
 	/* Why me / About the author: shared credential list (_includes/author.html) */
 	.mod-author { display: grid; grid-template-columns: 1fr; gap: 20px 28px; align-items: start; margin-top: 12px; }
@@ -98,7 +98,7 @@
 	/* Contacts and short bio (/about) */
 	.mod-contacts { list-style: none; margin: 16px 0 0; padding: 0; max-width: 62ch; }
 	.mod-contacts li { display: grid; grid-template-columns: 1fr; gap: 4px 12px; padding: 10px 0; border-bottom: 1px solid $mod-line; }
-	details.mod-bio { margin-top: 22px; max-width: 80ch; padding: 12px 18px; border: 1px solid $mod-line; border-radius: 10px; }
+	details.mod-bio { margin-top: 22px; max-width: $mod-reading; padding: 12px 18px; border: 1px solid $mod-line; border-radius: 10px; }
 	details.mod-bio summary { cursor: pointer; font-weight: 600; color: $mod-accent; min-height: 28px; }
 	.mod-bio__text { margin-top: 10px; padding: 16px 18px; border: 1px dashed $mod-border-dashed; border-radius: 8px; background: $mod-band; }
 	.mod-bio__text p { margin-top: 10px; color: $mod-ink; }
@@ -106,14 +106,14 @@
 	.mod-figure { margin: 16px 0 0; }
 	.mod-figure img { display: block; width: 100%; height: auto; border-radius: 10px; aspect-ratio: 3 / 2; object-fit: cover; }
 	.mod-figure figcaption { margin-top: 6px; font-size: 0.85rem; color: $mod-mute; }
-	.mod-story p { margin-top: 12px; max-width: 68ch; color: $mod-body; }
+	.mod-story p { margin-top: 12px; max-width: $mod-reading; color: $mod-body; }
 
 	/* Lists with topic filters (/talks, /articles) */
 	.mod-nl { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-top: 12px; padding: 6px 12px; border: 1px solid $mod-line; border-radius: 999px; background: $mod-band; font-size: 0.875rem; color: $mod-mute; }
 	.mod-nl::before { content: "\2709"; color: $mod-accent; }
 	.mod-nl a { font-weight: 600; text-decoration: none; }
 	.mod-nl + h2 { margin-top: 32px; }
-	.mod-list { margin: 10px 0 0; padding-left: 20px; max-width: 70ch; }
+	.mod-list { margin: 10px 0 0; padding-left: 20px; max-width: $mod-reading; }
 	.mod-list li { margin: 4px 0; }
 	.mod-split__photo { display: none; width: 100%; height: 100%; max-height: 300px; object-fit: cover; object-position: 50% 35%; border-radius: 10px; }
 	.mod-callout--action { flex-wrap: wrap; align-items: center; justify-content: space-between; max-width: none; }
@@ -151,10 +151,10 @@
 	.mod-section h2 + .mod-rowlist, .mod-section h2 + .mod-intro { margin-top: 14px; }
 	/* Links inside running text are underlined, so they read as links without relying on colour */
 	.mod-text a, .mod-intro a, .mod-lead a, .mod-list a, .mod-story a, .mod-fees a, .mod-facts a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
-	.mod-text { margin-top: 12px; max-width: 72ch; color: $mod-body; }
+	.mod-text { margin-top: 12px; max-width: $mod-reading; color: $mod-body; }
 	.mod-linkrow a { font-weight: 600; text-decoration: none; }
 	.mod-linkrow a:hover { text-decoration: underline; }
-	.mod-linkrow > span { display: block; max-width: 75ch; margin-top: 2px; font-size: 0.875rem; color: $mod-mute; }
+	.mod-linkrow > span { display: block; max-width: $mod-reading; margin-top: 2px; font-size: 0.875rem; color: $mod-mute; }
 	.mod-linkrow > span a { font-weight: 400; }
 	.mod-rowlist > li.mod-rowgroup { padding: 18px 0 2px; border-bottom: 0; font-size: 0.8rem; font-weight: 600; color: $mod-label; }
 	.mod-figure--wide { max-width: 900px; }
@@ -166,12 +166,12 @@
 	.mod-card__def { font-style: italic; }
 	.mod-projectrow h3 a, .mod-card h3 a { text-decoration: none; }
 	.mod-projectrow h3 a:hover, .mod-card h3 a:hover { text-decoration: underline; }
-	.mod-projectrow p { margin-top: 4px; max-width: 75ch; font-size: 0.95rem; }
+	.mod-projectrow p { margin-top: 4px; max-width: $mod-reading; font-size: 0.95rem; }
 
 	.mod-details { margin-top: 14px; border-top: 1px solid $mod-line; }
 	.mod-details details { padding: 12px 0; border-bottom: 1px solid $mod-line; }
 	.mod-details summary { cursor: pointer; font-weight: 600; color: $mod-ink; }
-	.mod-details details p { margin-top: 8px; max-width: 75ch; font-size: 0.95rem; }
+	.mod-details details p { margin-top: 8px; max-width: $mod-reading; font-size: 0.95rem; }
 
 	/* One talk (_includes/talk.html) */
 	.mod-talkrow { display: grid; grid-template-columns: 1fr; gap: 8px 18px; align-items: start; scroll-margin-top: 16px; }
