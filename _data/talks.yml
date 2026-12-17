@@ -22,7 +22,6 @@
   projects: [et, amet]
   bookable: false
   video: https://www.youtube.com/embed/LfzxyRkoO1s?si=gmwtBnzKwIu5oCbp
-  video_extra: https://www.youtube.com/embed/_ByDhOSI9iY?si=4L3p3eiYKfHIciDJ
   slides: https://speakerdeck.com/player/707c774c510140d1b24962eb6a79d994
   links:
     - { label: "Podcast interview", url: "https://software-architektur.tv/2026/03/11/episode306.html" }
