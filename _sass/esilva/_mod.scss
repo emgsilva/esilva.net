@@ -155,6 +155,8 @@
 	.mod-rowlist > li.mod-rowgroup { padding: 18px 0 2px; border-bottom: 0; font-size: 0.8rem; font-weight: 600; color: $mod-accent; }
 	.mod-figure--wide { max-width: 900px; }
 	.mod-figure--tall { max-width: 560px; }
+	.mod-figure--wide, .mod-figure--tall { margin-inline: auto; }
+	.mod-figure--wide figcaption, .mod-figure--tall figcaption { text-align: center; }
 	.mod-figure--wide img, .mod-figure--tall img { aspect-ratio: auto; object-fit: contain; border-radius: 0; }
 	.mod-card__since { font-size: 0.8rem; font-weight: 600; color: $mod-accent; }
 	.mod-card__def { font-style: italic; }
