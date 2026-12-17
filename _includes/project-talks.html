@@ -1,0 +1,11 @@
+{%- comment -%}
+  Talks of one project, from _data/talks.yml (newest first). Parameter: project (st, et, at, amet).
+{%- endcomment -%}
+<ul class="mod-rowlist">
+  {%- for t in site.data.talks %}
+  {%- if t.projects contains include.project %}
+  <li class="mod-linkrow"><a href="/talks/#{{ t.id }}">{{ t.title }}</a><span>{{ t.where }}</span></li>
+  {%- endif %}
+  {%- endfor %}
+</ul>
+<p class="mod-small">All talks, with videos and slides: <a href="/talks/">Talks</a></p>

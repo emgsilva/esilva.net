@@ -1,45 +1,47 @@
 ---
 layout: default
 title: Projects
+description: "Projects Eduardo da Silva has been working on over the years: Sociotechnical Architecture, Effective Enabling Teams, Architecture Topologies and AMET, the building blocks of his Modern Org Dynamics trainings and consulting."
 permalink: /projects/
+wide: true
 ---
+{%- comment -%}
+  Cards and rows come from the project pages: front matter "project: active | archived",
+  ordered by "project_order", showing "since" and "lead".
+{%- endcomment -%}
+{%- assign project_pages = site.pages | where_exp: "p", "p.project" | sort: "project_order" -%}
 
-<div class="home">
-  <img src="/assets/projects.png" width="60px" align="left" hspace="10px">
-  {% if page.title %}
-  <h1>{{ page.title }}</h1>
-  {% endif %}
+<div class="mod">
 
-  <br>
+  <section class="mod-section">
+    <h1>Projects</h1>
+    {% include newsletter-line.html what="these projects" %}
+    <h2>Active projects</h2>
+    <p class="mod-intro">Projects I have been working on over the years. The resulting research, principles and practices form the building blocks of my <a href="/training/">trainings</a>, <a href="/articles/">articles</a> and <a href="/consulting/">consulting</a> activities.</p>
+    <div class="mod-grid mod-grid--four">
+      {%- for p in project_pages %}
+      {%- if p.project == "active" %}
+      <div class="mod-card">
+        <div class="mod-card__tag">{{ p.since }}</div>
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.lead }}</p>
+        <a class="mod-card__go" href="{{ p.url }}" aria-label="Open the {{ p.title }} project">Open the project</a>
+      </div>
+      {%- endif %}
+      {%- endfor %}
+    </div>
+  </section>
 
-  <h2>Active Projects</h2>
-
-  <ul>
-    <li><a href="/sociotechnical">Sociotechnical Systems Evolution & Architecture</a> (<i>2019-..</i>): my articles and talks (and
-      reference materials) on the topic of Sociotechnical Systems Evolution and Architecture: <i>the co-design and evolution of social and technical systems of an organization (in a given environment).</i></li>
-    <li><a href="/enabling-teams">Effective Enabling Teams</a> (<i>2021-..</i>): my articles and talks (and
-      reference materials) on the topic of Effective Enabling Teams: <i>leveraging Enabling Teams to up-skill and address missing capabilities effectively in organizations, so they can achieve a more sustainable fast flow of value & change.</i></li>
-    <li><a href="/architecture-topologies">Architecture Topologies</a> (<i>2021-..</i>): my articles and talks (and
-      reference materials) on the topic of Architecture Topologies: <i>thinking models and practices to help understand and how organizations can improve their approach to architecture.</i></li>
-  </ul>
-
-  <br>
-
-  <h2>Archived & Dormant Projects</h2>
-  <ul>
-    <li><a href="/well-rounded-product-teams">Well Rounded Product Teams</a> (<i>2019</i>): my articles and talks
-      (and reference materials) on the topic of Well Rounded Product Teams</li>
-    <li><a href="/everyone-architects">Everyone Architects</a> (<i>2018</i>): my articles and talks (and reference
-      materials) on interesting architecture considerations to have while building software products. Nowadays teams
-      own the software products they build, and consequently everyone should have a role/input on <i>the important
-        decisions</i> (= "architecture") related with the project. This does not mean everyone needs to be a software
-      architect, however I argue that everyone should be mindful and aware of architecture (<i>the important
-        decisions</i>).</li>
-    <li><a href="https://web.archive.org/web/20140113213455/http://wwwhome.ewi.utwente.nl/~goncalvesem/">PhD
-        Research</a> (<i>2007-2011</i>): My PhD thesis was on "User-centric Service Composition", at University of
-      Twente, Netherlands. My publications can be found here: <a
-         href="https://research.utwente.nl/en/publications/?search=eduardo+goncalves+da+silva">publications</a>
-    </li>
-  </ul>
+  <section class="mod-section">
+    <h2>Archived &amp; dormant projects</h2>
+    <ul class="mod-rowlist">
+      {%- for p in project_pages %}
+      {%- if p.project == "archived" %}
+      <li class="mod-linkrow"><a href="{{ p.url }}">{{ p.title }}</a><span>{{ p.since }} · {{ p.lead }}</span></li>
+      {%- endif %}
+      {%- endfor %}
+      <li class="mod-linkrow"><a href="https://web.archive.org/web/20140113213455/http://wwwhome.ewi.utwente.nl/~goncalvesem/">PhD Research</a><span>2007-2011 · My PhD thesis on "User-centric Service Composition", University of Twente, Netherlands (<a href="https://research.utwente.nl/en/publications/?search=eduardo+goncalves+da+silva">publications</a>).</span></li>
+    </ul>
+  </section>
 
 </div>

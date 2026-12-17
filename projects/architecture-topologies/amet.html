@@ -1,66 +1,52 @@
 ---
-layout: default
+layout: project
 title: Architecture Modernization Enabling Team (AMET)
+project: active   # listed on /projects
+project_order: 4
+since: Since 2023
+lead: "An architecture enabling team that helps to execute modernization (address missing capabilities) with the affected teams and stakeholders."
+description: "An architecture enabling team that helps to execute modernization (address missing capabilities) with the affected teams and stakeholders."
 permalink: /amet
+wide: true
+exclude: true
+closing: amet
+sections:
+  - { id: what-is-amet, label: "What is it?" }
+  - { id: articles, label: "Articles" }
+  - { id: talks, label: "Talks" }
+  - { id: podcasts, label: "Podcast" }
 redirect_from:
   - /architecture-topologies/amet
-exclude: true
 ---
 
-<div class="home">
-  <h1>Architecture Modernization Enabling Team (AMET)</h1>
+<section class="mod-section" id="what-is-amet">
+  <h2>What is an AMET?</h2>
+  <p class="mod-text">Architecture Modernization Enabling Team (AMET) is an architecture enabling team that helps to execute modernization (address missing capabilities) with the affected teams and stakeholders. The main reason for its existence is to counter-balance and address the typical complex challenges that such modernization initiatives have. For example, the time and forces these impose on multiple teams in the course of many months or even years. If we don't have enough attention to facilitate those activities the modernization efforts are eventually often discarded or de-prioritized. This concept and pattern was originally created by myself and Nick Tune in 2023, as we observed the need for such an Enabling Team while helping multiple client organizations kickstarting their Architecture Modernization journeys. This page compiles articles, talks and references on this topic.</p>
+  <figure class="mod-figure mod-figure--tall">
+    <a href="/assets/amet-in-a-nutshell.jpg"><img src="/assets/amet-in-a-nutshell.jpg" alt="Architecture Modernization Enabling Teams (AMET) in a nutshell"></a>
+    <figcaption>Click to enlarge. The AMET in a nutshell: typical stages of modernization and AMET activities.</figcaption>
+  </figure>
+</section>
 
-  <p><i>[2023-..]</i></p>
-
-  <a href="#articles">✍🏻 Articles</a> | <a href="#talks">🎙️ Talks</a> | <a href="#products">⭐️ Products</a>
-  <br><br>
-
-  <div style="border:1px dotted black; padding:1em; background-color: beige">
-    <h3><b>📢 News</b> - I now provide consulting services on these topics!</h3>
-    <p>If you are looking for help on these topics feel free to <a href="mailto:eduardo@esilva.net">contacting me</a>, and/or check my <a href="/consulting">consulting page</a> or <a href="/products">products page</a> for more details on how I can help you around topics and different aspects of kickstart and effectively executing architecture modernization.</p>
-  </div>
-  <br>
-
-  <h2>What is Architecture Modernization Enabling Team (AMET)?</h2>
-  <p>Architecture Modernization Enabling Team (AMET) is an Architecture Enabling Team (and <a href="/architecture-topologies">Architecture Topology</a>) that focuses on coordinating and up-skilling all teams and stakeholders involved in an architecture modernization initiative. The main reason for its existence is to counter-balance and address the typical complex challenges that such modernization initiatives have. For example, the time and forces these impose on multiple teams in the course of many months or even years. If we don't have enough attention to facilitate those activities the modernization efforts are eventually often discarded or de-prioritized. This concept and pattern was originally created by myself and Nick Tune in 2023, as we observed the need for such an Enabling Team while helping multiple client organizations kickstarting their Architecture Modernization journeys. This page will compile articles, talks and references on this topic, and you can also find relevant <a href="#products">products</a> I offer to support organizations that need support in this topic).</p>
-
-  <br>
-  <div align="center"><a href="/assets/amet-in-a-nutshell.jpg"><img src="/assets/amet-in-a-nutshell.jpg" alt="Architecture Modernization Enabling Teams (AMET)" width="100%" /></a><br><i>[click on image to enlarge]</i><br></div>
-  <i>(this diagram shows the AMET in a nutshell - typical stages of modernization and AMET activities)</a></i>
-  <br><br>
-
-  <h2>✍🏻 AMET Article Series</h2>
-  <ul>
-    <li><a href="https://esilva.net/articles/architecture-modernization-enabling-team">1: Architecture Modernization Enabling Teams (AMET)</a></li>
-    <li><a href="https://esilva.net/articles/forming-amet">2: Forming an Architecture Modernization Enabling Team (AMET)</a></li>
+<section class="mod-section" id="articles">
+  <h2>Articles</h2>
+  <ul class="mod-rowlist">
+    <li class="mod-rowgroup">AMET article series</li>
+    <li class="mod-linkrow"><a href="/articles/architecture-modernization-enabling-team">1: Architecture Modernization Enabling Teams (AMET)</a></li>
+    <li class="mod-linkrow"><a href="/articles/forming-amet">2: Forming an Architecture Modernization Enabling Team (AMET)</a></li>
+    <li class="mod-rowgroup">Other articles</li>
+    <li class="mod-linkrow"><a href="/tla_insights/architecture-topologies">Architecture Topologies &amp; Architecture as Enabling Team</a></li>
   </ul>
+</section>
 
-  <a name="articles"></a>
-  <h2>✍🏻 Other Articles</h2>
-  <ul>
-    <li><a href="https://esilva.net/tla_insights/architecture-topologies">Architecture Topologies & Architecture as Enabling Team</a></li>
+<section class="mod-section" id="talks">
+  <h2>Talks</h2>
+  {% include project-talks.html project="amet" %}
+</section>
+
+<section class="mod-section" id="podcasts">
+  <h2>Podcasts</h2>
+  <ul class="mod-rowlist">
+    <li class="mod-linkrow"><a href="https://www.youtube.com/watch?v=sDLGB6VWrDg">Architecture Modernization</a><span>GOTO Book Club Podcast, June 2024</span></li>
   </ul>
-
-  <a name="talks"></a>
-  <h2>🎙️ Talks & Podcasts</h2>
-  <ul>
-    <li><a href="/talks/#sag2026">Architecture Modernizatoin Enabling Team (AMET)</a>, Software Architecture Gathering 2026, November 2026</li>
-    <li><a href="/talks/#ama2025">Towards Effective Execution of Architecture Modernization</a>, Agile meets Architecture 2025, with Nick Tune, April 2025</li>
-    <li><a href="/talks/#kandddinsky_2024">Memoirs of an Architecture Modernization Facilitator</a>, Closing Keynote Kandddinsky 2024 ( with Nick Tune), October 2023</li>
-    <li><a href="/talks/#agiletourvienna_2023">Towards Sustainable Learning, Designing and Decision-making Systems</a>, Keynote Agile Tour Vienna, September 2023</li>
-    <li><a href="/talks/#agilemeetsarchitecture_2023">Towards Architecture Topologies for Sustainable Fast Flow of Change</a>, Opening Keynote Agile meets Architecture, October 2023</li>
-    <li><a href="https://www.youtube.com/watch?v=sDLGB6VWrDg">Architecture Modernization</a>, GOTO Book Club Podcast, June 2024</li>
-  </ul>
-
-  <a name="products"></a>
-  <h2>⭐️ Relevant Products</h2>
-  <ul>
-    <li><a href="/continuous-modernization">Enabling Continuous Modernization</a> - 🆕 two-month online cohort for leaders and change agents on sociotechnical modernization, including when and how to set up an AMET. First cohort in Q1 2027.</li>
-    <li><a href="/products/modernization-kickstarter">Sociotechnical Architecture Modernization Kickstarter Program</a> - Program with several sessions to understand, orient and kickstart your architecture & teams modernization, followed by day-to-day enabling support to help you effectively execute the initial phases of a modernization initiative (together with your own teams and modernization enabling team).</li>
-      <li><a href="/products/modernization-assessment">Modernization Assessment & Advice</a> - Provide assessment and advising to improve the effectiveness of your modernization efforts. I can provide support on different topics, such as: architecture, platforms, team topologies and product & tech organization modernization, among others. This can be a single session, or a multi-session engagement.</li>
-    <li><a href="/products/architecture-as-enabling-team">Architecture as an Enabling Team</a> - workshops (& other sessions) to help your organization position architecture as an enabling team - and with that support a faster flow of value & change, with clear alignment to the broader organization objectives.</li>
-  </ul>
-
-  <a rel="me" style="color:white" href="https://mastodon.social/@eduardodasilva">.</a>
-
-</div>
+</section>
