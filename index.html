@@ -1,80 +1,74 @@
 ---
 layout: default
-title: Eduardo da Silva — Independent Consultant
+title: "Eduardo da Silva: Modern Org Dynamics trainings and consulting"
+full_title: true
 permalink: /
-description: "Independent consultant helping tech organizations modernize dynamics, architecture and leadership to achieve fast flow of value sustainably."
+wide: true
 ---
 
-<main class="home">
-  <header class="hero">
-    <div class="hero__content">
-      <h1 class="hero__title">Eduardo da Silva, PhD</h1>
-      <p class="hero__lead">Independent consultant helping tech organizations modernize dynamics, architecture and leadership to achieve fast flow of value sustainably.</p>
+<div class="mod">
 
-      <p>
-        <a href="https://calendly.com/esilva-net/30min" class="cta">☎️ Book a free 30‑min call</a> &nbsp;&nbsp; 
-        <a href="mailto:eduardo@esilva.net" class="link--muted">📧 Email me</a>
-      </p>
-
-      🧭 <strong>What I do:</strong> Consulting on modernization/improvement of organizational dynamics and architecture; training, coaching and advising leaders and teams.<br>
-      👥 <strong>Who I help:</strong> Tech-enabled organizations, in particular engineering and product leadership (CTOs, CPOs, VPs, Tech Leads, Product Managers, etc.) and teams.<br>
-      🎯 <strong>Outcome:</strong> Sustainable fast flow of value, better decision-making, stronger teams and organization capability.<br>
-      <br>
-      <p>On this website, you can find my <a href="/consulting">consulting services</a> and <a href="/products">products</a>, and also check my <a href="/articles/">writings</a>, <a href="/talks/">talks</a>, among other things.</p>
+  <section class="mod-section mod-hero">
+    <div>
+      <h1>Eduardo da Silva, PhD</h1>
+      <p class="mod-role">Independent consultant and trainer</p>
+      <p class="mod-lead">I help tech-enabled organizations build <b>Modern Org Dynamics</b> that can fully leverage AI to achieve fast, sustainable value creation. I have more than 20 years of experience in tech, 10 of them supporting multiple successful modernizations of org dynamics.</p>
+      <div class="mod-btns">
+        <a class="mod-btn" href="/training/">Check trainings</a>
+        <a class="mod-btn" href="/consulting/">Check consulting</a>
+      </div>
+      <p class="mod-more"><a class="mod-textlink" href="{{ site.data.links.call }}" target="_blank" rel="noopener">Book a free 30-min call →</a></p>
     </div>
+    <img class="mod-hero__photo" src="/assets/eduardo-headshot.jpg" alt="Eduardo da Silva" width="600" height="720">
+  </section>
 
-    <div class="hero__img">
-      <img src="assets/photo-eduardo.jpg" alt="Eduardo da Silva">
+  <section class="mod-section">
+    <h2>Modern Org Dynamics: how can I help</h2>
+    <div class="mod-grid">
+      <div class="mod-card">
+        <div class="mod-card__tag">Training: learn the skills</div>
+        <h3>Enabling Continuous Modernization</h3>
+        <p class="mod-card__meta">Two-month online cohort. First cohort Q1 2027.</p>
+        <p>Also coming: <b>MOD4AI</b>, training on the org dynamics that let you leverage AI.</p>
+        <a class="mod-card__go" href="/training/">Check trainings</a>
+      </div>
+      <div class="mod-card">
+        <div class="mod-card__tag">Consulting: build the capabilities</div>
+        <h3>Assessment, Kickstarter, coaching</h3>
+        <p class="mod-card__meta">Address your most relevant constraints and build the capabilities: from a first assessment to kickstarting and enabling continuous modernization in your organization.</p>
+        <a class="mod-card__go" href="/consulting/">Check consulting</a>
+      </div>
+      <div class="mod-card">
+        <div class="mod-card__tag">Writing: newsletter and articles</div>
+        <h3>Modern Org Dynamics newsletter</h3>
+        <p class="mod-card__meta">{{ site.data.newsletter.pitch }}</p>
+        <p class="mod-card__meta">Plus years of articles on enabling teams, architecture and org dynamics.</p>
+        <div class="mod-card__go mod-card__go--links"><a href="/newsletter/">Check newsletter</a><a href="/articles/">Read articles</a></div>
+      </div>
     </div>
-  </header>
+  </section>
 
-  <section class="features">
-    <h2>FEATURED SERVICES</h2>
-    <div class="features__grid">
-      <article class="feature-card feature-card--new">
-        <h3><span class="feature-card__badge">New</span> Enabling Continuous Modernization</h3>
-        <p>Two-month online cohort for leaders and change agents on continuous modernization: keep up as AI accelerates change, by closing capability gaps and scaling what works sustainably. First cohort in Q1 2027.</p>
-        <a href="/continuous-modernization">Join the interest list →</a>
-      </article>
-
-      <article class="feature-card">
-        <h3>Modernization Kickstarter Program</h3>
-        <p>Multi-month program to orient, kickstart and enable modernization and long-lasting improvement.</p>
-        <a href="/products/modernization-kickstarter">Learn more →</a>
-      </article>
-
-      <article class="feature-card">
-        <h3>Effective Enabling Teams</h3>
-        <p>Course to create enabling teams and scale organizational learning & improvement.</p>
-        <a href="https://academy.teamtopologies.com/courses/effective-enabling-teams">Course →</a>
-      </article>
-
-      <article class="feature-card">
-        <h3>Modernization Assessment & Advice</h3>
-        <p>Strategic assessment to identify prioritized effective modernization options.</p>
-        <a href="/products/modernization-assessment">Explore →</a>
-      </article>
+  <section class="mod-section">
+    <h2>My elements of Modern Org Dynamics</h2>
+    <p class="mod-intro">Research and practice I've developed over the years. They are the building blocks of the trainings and consulting, not separate offers.</p>
+    <div class="mod-elems">
+      <a href="/sociotechnical">Sociotechnical Architecture<small>Co-evolving teams and technology</small></a>
+      <a href="/architecture-topologies">Architecture Topologies<small>How organizations learn, design and decide</small></a>
+      <a href="/enabling-teams">Effective Enabling Teams<small>Scaling learning and new capabilities</small></a>
+      <a href="/amet">AMET<small>Architecture Modernization Enabling Team, with Nick Tune</small></a>
     </div>
-    
   </section>
 
   {% if site.posts.size > 0 %}
-  <section class="posts">
-    <h2>RECENT THINKING</h2>
-    <ul class="posts__list">
+  <section class="mod-section">
+    <h2>Recent thinking</h2>
+    <ul class="mod-posts">
       {% for post in site.posts limit:3 %}
-      <li class="posts__item">
-        <a href="{{ post.url | relative_url }}" class="posts__link">{{ post.title | escape }}</a>
-        <div class="posts__meta">
-          {% assign date_format = site.minima.date_format | default: "%b %-d, %Y" %}
-          <span class="post-meta">{{ post.date | date: date_format }}</span>
-          {% if site.show_excerpts %} — {{ post.excerpt }} {% endif %}
-        </div>
-      </li>
+      <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a><span>{{ post.date | date: "%b %-d, %Y" }}</span></li>
       {% endfor %}
     </ul>
-    <p class="posts__more"><a href="/articles/">All articles →</a></p>
+    <p class="mod-more"><a class="mod-textlink" href="/articles/">All articles →</a></p>
   </section>
   {% endif %}
 
-</main>
+</div>
