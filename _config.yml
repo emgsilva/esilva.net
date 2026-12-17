@@ -53,6 +53,10 @@ defaults:
       nav: Articles
       wide: true
   - scope:
+      path: "tla"
+    values:
+      wide: true
+  - scope:
       path: "projects"
     values:
       nav: Projects
