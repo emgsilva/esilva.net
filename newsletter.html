@@ -1,0 +1,63 @@
+---
+layout: default
+title: "Modern Org Dynamics newsletter"
+full_title: true
+description: "Every two weeks, in five minutes: one idea or insight from my work on modern org dynamics, plus two or three resources from pioneers and practitioners worth your time."
+permalink: /newsletter/
+---
+
+<div class="mod">
+
+  <section class="mod-section">
+    <h1>Modern Org Dynamics newsletter</h1>
+    <p class="mod-lead mod-lead--strong">{{ site.data.newsletter.pitch }}</p>
+    <p class="mod-intro">For leaders and change agents evolving tech-enabled organizations to create value fast and sustainably, with dynamics that let AI amplify value creation, instead of debt and messiness.</p>
+    {%- if site.data.newsletter.issues.size == 0 %}
+    <div class="mod-status"><i aria-hidden="true"></i>First issue coming soon.</div>
+    {%- endif %}
+    <div class="mod-btns"><a class="mod-btn" href="{{ site.data.links.newsletter_subscribe }}">Subscribe (free)</a><span class="mod-small mod-small--inline">Via Substack. Leave anytime.</span></div>
+  </section>
+
+  <section class="mod-section">
+    <h2>What you get</h2>
+    <div class="mod-grid">
+      <div class="mod-card"><div class="mod-card__tag">My work</div><h3>One idea or insight from my work</h3><p>A short piece on modern org dynamics, architecture, leadership or operating models, often about how to evolve your org dynamics to maximize your ability to leverage AI.</p></div>
+      <div class="mod-card"><div class="mod-card__tag">Curated for you</div><h3>Picks from pioneers and practitioners</h3><p>My insights on two or three articles, talks or books worth your time.</p></div>
+      <div class="mod-card"><div class="mod-card__tag">On the radar</div><h3>Coming up</h3><p>Heads-ups on what's happening in the field, plus a quick look at my upcoming trainings, talks and other resources.</p></div>
+    </div>
+    <div class="mod-btns"><a class="mod-btn" href="{{ site.data.links.newsletter_subscribe }}">Subscribe (free)</a></div>
+  </section>
+
+  <section class="mod-section">
+    <h2>About the author</h2>
+    {% include author.html %}
+    <p class="mod-more"><a class="mod-textlink" href="/about/">More about me</a></p>
+  </section>
+
+  <section class="mod-section">
+    <h2>Recent issues</h2>
+    {%- if site.data.newsletter.issues.size > 0 %}
+    <ul class="mod-rows">
+      {%- for i in site.data.newsletter.issues limit:10 %}
+      <li><a href="{{ i.url }}">{{ i.title }}</a><span>{{ i.date | date: "%b %-d, %Y" }}</span></li>
+      {%- endfor %}
+    </ul>
+    <p class="mod-more"><a class="mod-textlink" href="{{ site.data.links.newsletter_archive }}">All issues on Substack</a></p>
+    {%- else %}
+    <div class="mod-empty">First issue coming soon.</div>
+    {%- endif %}
+  </section>
+
+  <section class="mod-section">
+    <h2>TLA_insights archive</h2>
+    <p class="mod-intro">Before the Modern Org Dynamics newsletter, I published TLA_insights: short articles sharing my insights on interesting books, articles and talks on Technical Leadership and Architecture. You can still read them all on the <a href="/tla_insights/">TLA_insights page</a>, along with the digest compilations below.</p>
+    <ul class="mod-rows">
+      <li><a href="/tla_insights/digest-5">Digest 5: Architecture Topologies and Scopes</a><span>July 2021</span></li>
+      <li><a href="/tla_insights/digest-4">Digest 4: System Thinking &amp; Product Thinking</a><span>March 2021</span></li>
+      <li><a href="/tla_insights/digest-3">Digest 3: Tech Vision and Strategy</a><span>Dec 2020</span></li>
+      <li><a href="/tla_insights/digest-2">Digest 2: Team Topologies and modern architecture</a><span>Oct 2020</span></li>
+      <li><a href="/tla_insights/digest-1/">Digest 1: Sociotechnical architecture</a><span>Sept 2020</span></li>
+    </ul>
+  </section>
+
+</div>
