@@ -223,6 +223,7 @@
 		.mod-split__photo { display: block; }
 		.mod-talkrow { grid-template-columns: minmax(0, 1fr) auto; }
 		.mod-embeds { grid-template-columns: 1fr 1fr; }
+		.mod-embeds--stack { grid-template-columns: 1fr; }
 		.mod-contacts li { grid-template-columns: 9em minmax(0, 1fr); }
 	}
 
