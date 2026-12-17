@@ -64,7 +64,7 @@ defaults:
       path: ""
     values:
       image:
-        path: /assets/esilva-share.jpg
+        path: /assets/share/share-home.jpg
         width: 1200
         height: 630
         alt: "Eduardo da Silva, PhD: Modern Org Dynamics"
