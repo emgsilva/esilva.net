@@ -38,6 +38,19 @@ plugins:
 whitelist: 
   - jekyll-redirect-from
 
+# files kept out of the built site. Setting exclude replaces Jekyll's defaults,
+# so the default entries (and CNAME, which GitHub Pages adds) are listed again.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - CNAME
+  - compose.yaml
+
 feed:
   path: feed.xml
 
