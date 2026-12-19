@@ -7,10 +7,10 @@ photo: /assets/eduardo-talk-photo.jpg
 photo_alt: "Eduardo da Silva giving a talk"
 facts:
   - "Experienced organization consultant, with multiple successful modernizations of org dynamics over the past 10 years"
+  - '<a href="https://teamtopologies.com/ttvp" target="_blank" rel="noopener">Team Topologies Valued Practitioner (TTVP)</a> and co-creator of the Architecture Modernization Enabling Team (AMET) pattern, with Nick Tune'
   - "Former Principal Tech Lead at bol.com (2017-2022), leading the transformation into a product-led organization (150+ product teams); before that, startup founder and CTO"
   - "Sociotechnical architect, with more than 20 years in tech as software engineer and architect"
   - 'Writing for years about enabling teams, sociotechnical architecture and org dynamics, in <a href="/articles/">articles</a> here on esilva.net'
   - 'Conference keynote speaker (Agile meets Architecture, Agile Tour Vienna), with <a href="/talks/">talks</a> at DDD Europe, Craft-Conf and NewCrafts'
-  - "Team Topologies Valued Practitioner (TTVP) and co-creator of the Architecture Modernization Enabling Team (AMET) pattern, with Nick Tune"
   - 'Domain-Driven Design (DDD) practitioner and one of the core maintainers of the <a href="https://github.com/ddd-crew" target="_blank" rel="noopener">ddd-crew</a> resources on GitHub'
   - "PhD in Computer Science, University of Twente"
