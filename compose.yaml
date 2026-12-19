@@ -1,0 +1,19 @@
+# Local preview of the site.
+# Start: docker compose up   (then open http://localhost:4000)
+# Stop:  Ctrl+C, then docker compose down
+# The gem cache lives in the external volume esilva-gems, so gems are reused
+# between runs. Create it once with: docker volume create esilva-gems
+services:
+  site:
+    image: ruby:3.3
+    working_dir: /srv/jekyll
+    command: sh -c "bundle install && exec bundle exec jekyll serve --host 0.0.0.0"
+    ports:
+      - "4000:4000"
+    volumes:
+      - .:/srv/jekyll
+      - esilva-gems:/usr/local/bundle
+
+volumes:
+  esilva-gems:
+    external: true
